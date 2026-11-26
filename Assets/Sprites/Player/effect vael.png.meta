@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: ea226fc4f7e54794582eb97138fe6ab3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3595058122696301454
+    second: effect vael_0
+  - first:
+      213: -2304251784674548945
+    second: effect vael_1
+  - first:
+      213: 6754177258183447905
+    second: effect vael_2
+  - first:
+      213: 5359227888713001370
+    second: effect vael_3
+  - first:
+      213: -2371922074232249731
+    second: effect vael_4
+  - first:
+      213: 8549263658495405365
+    second: effect vael_5
+  - first:
+      213: 7546217963921118282
+    second: effect vael_6
+  - first:
+      213: 5396546803164867419
+    second: effect vael_7
+  - first:
+      213: 3109746002393738646
+    second: effect vael_8
+  - first:
+      213: 3743012567687460424
+    second: effect vael_9
+  - first:
+      213: 5881189180626282558
+    second: effect vael_10
+  - first:
+      213: 7923755765786279021
+    second: effect vael_11
+  - first:
+      213: -9156910966701878372
+    second: effect vael_12
+  - first:
+      213: 1229553092414056025
+    second: effect vael_13
+  - first:
+      213: -4384437037761496029
+    second: effect vael_14
+  - first:
+      213: 5448115945050990082
+    second: effect vael_15
+  - first:
+      213: 3932671549396476605
+    second: effect vael_16
+  - first:
+      213: 1175675900311664580
+    second: effect vael_17
+  - first:
+      213: -4917254576471867757
+    second: effect vael_18
+  - first:
+      213: -8686220895974120972
+    second: effect vael_19
+  - first:
+      213: 266073893414863252
+    second: effect vael_20
+  - first:
+      213: 3536107054502450431
+    second: effect vael_21
+  - first:
+      213: 4964031286010736984
+    second: effect vael_22
+  - first:
+      213: -2754510080153268683
+    second: effect vael_23
+  - first:
+      213: 7180867106039320559
+    second: effect vael_24
+  - first:
+      213: 8247136213145845115
+    second: effect vael_25
+  - first:
+      213: 5939620769649711140
+    second: effect vael_26
+  - first:
+      213: -6951334935779832294
+    second: effect vael_27
+  - first:
+      213: -200399490700695256
+    second: effect vael_28
+  - first:
+      213: 6403897769681272602
+    second: effect vael_29
+  - first:
+      213: 4710507967135983880
+    second: effect vael_30
+  - first:
+      213: -233724164123352976
+    second: effect vael_31
+  - first:
+      213: 1815706248883537485
+    second: effect vael_32
+  - first:
+      213: -9185376583050990548
+    second: effect vael_33
+  - first:
+      213: -1272570414169220464
+    second: effect vael_34
+  - first:
+      213: 2650864363908880432
+    second: effect vael_35
+  - first:
+      213: 2462735288923943313
+    second: effect vael_36
+  - first:
+      213: -6854835690815216697
+    second: effect vael_37
+  - first:
+      213: -1934436209162479818
+    second: effect vael_38
+  - first:
+      213: -125632299526405925
+    second: effect vael_39
+  - first:
+      213: -2868464923802170165
+    second: effect vael_40
+  - first:
+      213: -7606048424623712171
+    second: effect vael_41
+  - first:
+      213: -7158524497189257238
+    second: effect vael_42
+  - first:
+      213: -7656816365815255104
+    second: effect vael_43
+  - first:
+      213: 2914478149066812826
+    second: effect vael_44
+  - first:
+      213: 5321137114100104851
+    second: effect vael_45
+  - first:
+      213: -8268611368818802543
+    second: effect vael_46
+  - first:
+      213: -1147118613616557263
+    second: effect vael_47
+  - first:
+      213: -4741240657706738533
+    second: effect vael_48
+  - first:
+      213: 7174544937361651939
+    second: effect vael_49
+  - first:
+      213: -5342880576431704563
+    second: effect vael_50
+  - first:
+      213: 5975130584812285361
+    second: effect vael_51
+  - first:
+      213: 7864601806384162196
+    second: effect vael_52
+  - first:
+      213: -108570476680510744
+    second: effect vael_53
+  - first:
+      213: 5528907586497008621
+    second: effect vael_54
+  - first:
+      213: 5431290174129090767
+    second: effect vael_55
+  - first:
+      213: -2174821984892383920
+    second: effect vael_56
+  - first:
+      213: 7276105873979781136
+    second: effect vael_57
+  - first:
+      213: -4577799045764494152
+    second: effect vael_58
+  - first:
+      213: -4445416686725392529
+    second: effect vael_59
+  - first:
+      213: -4178177060464232626
+    second: effect vael_60
+  - first:
+      213: 4337567019484552274
+    second: effect vael_61
+  - first:
+      213: 5640190379589666091
+    second: effect vael_62
+  - first:
+      213: 1033854352489558781
+    second: effect vael_63
+  - first:
+      213: -433250739052710614
+    second: effect vael_64
+  - first:
+      213: 4516807963286317363
+    second: effect vael_65
+  - first:
+      213: 1778924347265844111
+    second: effect vael_66
+  - first:
+      213: -7324497096556898675
+    second: effect vael_67
+  - first:
+      213: 4991180535961597639
+    second: effect vael_68
+  - first:
+      213: 8102895423587287666
+    second: effect vael_69
+  - first:
+      213: 7134189172833550247
+    second: effect vael_70
+  - first:
+      213: -5865536591960554636
+    second: effect vael_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: effect vael_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274edc15fa9cb1ec0800000000000000
+      internalID: -3595058122696301454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23e965d537a500e0800000000000000
+      internalID: -2304251784674548945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165db006e68abbd50800000000000000
+      internalID: 6754177258183447905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99ea11de5dcf5a40800000000000000
+      internalID: 5359227888713001370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72aa72c07d351fd0800000000000000
+      internalID: -2371922074232249731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d66cf500615a670800000000000000
+      internalID: 8549263658495405365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a449031b14d89b860800000000000000
+      internalID: 7546217963921118282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b6960b9b264ea40800000000000000
+      internalID: 5396546803164867419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_8
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dae565389082b20800000000000000
+      internalID: 3109746002393738646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84675d6591ad1f330800000000000000
+      internalID: 3743012567687460424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38a910666e2e9150800000000000000
+      internalID: 5881189180626282558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cf4aa13e5d6fd60800000000000000
+      internalID: 7923755765786279021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c931bddbdfd1ce080800000000000000
+      internalID: -9156910966701878372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956a2d9e500401110800000000000000
+      internalID: 1229553092414056025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cf8207eb95723c0800000000000000
+      internalID: -4384437037761496029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_15
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206e7ef26989b9b40800000000000000
+      internalID: 5448115945050990082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2ef0020f7a39630800000000000000
+      internalID: 3932671549396476605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_17
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c770199007d05010800000000000000
+      internalID: 1175675900311664580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_18
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39efa33f30762cbb0800000000000000
+      internalID: -4917254576471867757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect vael_19
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f123eedd18547780800000000000000
+      internalID: -8686220895974120972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b470c68fce2fd0546a449a6805db62c3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      effect vael_0: -3595058122696301454
+      effect vael_1: -2304251784674548945
+      effect vael_10: 5881189180626282558
+      effect vael_11: 7923755765786279021
+      effect vael_12: -9156910966701878372
+      effect vael_13: 1229553092414056025
+      effect vael_14: -4384437037761496029
+      effect vael_15: 5448115945050990082
+      effect vael_16: 3932671549396476605
+      effect vael_17: 1175675900311664580
+      effect vael_18: -4917254576471867757
+      effect vael_19: -8686220895974120972
+      effect vael_2: 6754177258183447905
+      effect vael_3: 5359227888713001370
+      effect vael_4: -2371922074232249731
+      effect vael_5: 8549263658495405365
+      effect vael_6: 7546217963921118282
+      effect vael_7: 5396546803164867419
+      effect vael_8: 3109746002393738646
+      effect vael_9: 3743012567687460424
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
