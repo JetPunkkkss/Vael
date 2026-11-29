@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: 04e1dc78fdf335d45bd3bf5eedf10d77
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8298014211878830314
+    second: rumput & bunga_0
+  - first:
+      213: -644130527049788422
+    second: rumput & bunga_1
+  - first:
+      213: -3515978882973597162
+    second: rumput & bunga_2
+  - first:
+      213: 4608793410017533788
+    second: rumput & bunga_3
+  - first:
+      213: 5139075214230712056
+    second: rumput & bunga_4
+  - first:
+      213: 6433574870810763833
+    second: rumput & bunga_5
+  - first:
+      213: -2448876531158476888
+    second: rumput & bunga_6
+  - first:
+      213: -1260255168482997462
+    second: rumput & bunga_7
+  - first:
+      213: 2547617766891178441
+    second: rumput & bunga_8
+  - first:
+      213: -853738563317074449
+    second: rumput & bunga_9
+  - first:
+      213: -2694841535819990073
+    second: rumput & bunga_10
+  - first:
+      213: -5434864503938401184
+    second: rumput & bunga_11
+  - first:
+      213: 1854905578685555229
+    second: rumput & bunga_12
+  - first:
+      213: -1089225960188225471
+    second: rumput & bunga_13
+  - first:
+      213: 4432546597111713133
+    second: rumput & bunga_14
+  - first:
+      213: -7207207997551734161
+    second: rumput & bunga_15
+  - first:
+      213: 3730081047963787892
+    second: rumput & bunga_16
+  - first:
+      213: -3286445582601461429
+    second: rumput & bunga_17
+  - first:
+      213: -1239473967085427820
+    second: rumput & bunga_18
+  - first:
+      213: -9167150305399883935
+    second: rumput & bunga_19
+  - first:
+      213: -2711277623989178851
+    second: rumput & bunga_20
+  - first:
+      213: 7971877479861135442
+    second: rumput & bunga_21
+  - first:
+      213: -4694482210569553117
+    second: rumput & bunga_22
+  - first:
+      213: -823868875457691503
+    second: rumput & bunga_23
+  - first:
+      213: 417891181590902532
+    second: rumput & bunga_24
+  - first:
+      213: 1815165599742293483
+    second: rumput & bunga_25
+  - first:
+      213: 9159854569232395086
+    second: rumput & bunga_26
+  - first:
+      213: -8415262268013783147
+    second: rumput & bunga_27
+  - first:
+      213: 8157568635770028364
+    second: rumput & bunga_28
+  - first:
+      213: 5011528855537538363
+    second: rumput & bunga_29
+  - first:
+      213: -4054590988980775285
+    second: rumput & bunga_30
+  - first:
+      213: -8816368984740907117
+    second: rumput & bunga_31
+  - first:
+      213: -7588903520437143978
+    second: rumput & bunga_32
+  - first:
+      213: -4844781588310196133
+    second: rumput & bunga_33
+  - first:
+      213: -8095370550476300156
+    second: rumput & bunga_34
+  - first:
+      213: -922965971770843065
+    second: rumput & bunga_35
+  - first:
+      213: -1892521067026500891
+    second: rumput & bunga_36
+  - first:
+      213: -3323633304469946754
+    second: rumput & bunga_37
+  - first:
+      213: -8500202960536135689
+    second: rumput & bunga_38
+  - first:
+      213: 1577436013618114379
+    second: rumput & bunga_39
+  - first:
+      213: -3961153778867076624
+    second: rumput & bunga_40
+  - first:
+      213: -412036733252489250
+    second: rumput & bunga_41
+  - first:
+      213: 7982068167831170182
+    second: rumput & bunga_42
+  - first:
+      213: 2232512206224934339
+    second: rumput & bunga_43
+  - first:
+      213: -2158811070819536773
+    second: rumput & bunga_44
+  - first:
+      213: 7468250989301736496
+    second: rumput & bunga_45
+  - first:
+      213: 7241992179387601447
+    second: rumput & bunga_46
+  - first:
+      213: 1647874609948196460
+    second: rumput & bunga_47
+  - first:
+      213: 8347048777950081411
+    second: rumput & bunga_48
+  - first:
+      213: -1637360184540036630
+    second: rumput & bunga_49
+  - first:
+      213: 6824967377186758940
+    second: rumput & bunga_50
+  - first:
+      213: -6779728631567579049
+    second: rumput & bunga_51
+  - first:
+      213: -1228470508278205999
+    second: rumput & bunga_52
+  - first:
+      213: 2606074349787934395
+    second: rumput & bunga_53
+  - first:
+      213: -6347153572028799038
+    second: rumput & bunga_54
+  - first:
+      213: 7325845553748192362
+    second: rumput & bunga_55
+  - first:
+      213: -8211779618582050217
+    second: rumput & bunga_56
+  - first:
+      213: 7938436191115403557
+    second: rumput & bunga_57
+  - first:
+      213: -8964562067026684672
+    second: rumput & bunga_58
+  - first:
+      213: 6087924630933466919
+    second: rumput & bunga_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rumput & bunga_0
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 3019
+        width: 1253
+        height: 940
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae04e2006f7782370800000000000000
+      internalID: 8298014211878830314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_1
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 3066
+        width: 1073
+        height: 913
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3563ac2b69f07f0800000000000000
+      internalID: -644130527049788422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_2
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 3127
+        width: 1097
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612859a95dbb43fc0800000000000000
+      internalID: -3515978882973597162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_3
+      rect:
+        serializedVersion: 2
+        x: 3238
+        y: 3901
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f914f1039b5ff30800000000000000
+      internalID: 4608793410017533788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_4
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 3382
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe6c3aeda9a15740800000000000000
+      internalID: 5139075214230712056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_5
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 3354
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9322e8a2246a84950800000000000000
+      internalID: 6433574870810763833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_6
+      rect:
+        serializedVersion: 2
+        x: 2984
+        y: 3125
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7128505c7d30ed0800000000000000
+      internalID: -2448876531158476888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_7
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 3046
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b8834f99ca28ee0800000000000000
+      internalID: -1260255168482997462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_8
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 2260
+        width: 1099
+        height: 761
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9c5037cd4fa5320800000000000000
+      internalID: 2547617766891178441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_9
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 3018
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5fe6acc49e624f0800000000000000
+      internalID: -853738563317074449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_10
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 2809
+        width: 16
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb3b7ba6eff99ad0800000000000000
+      internalID: -2694841535819990073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_11
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2854
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c3f50678b7394b0800000000000000
+      internalID: -5434864503938401184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_12
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 2146
+        width: 1212
+        height: 751
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12617dcbc2fdb910800000000000000
+      internalID: 1854905578685555229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_13
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 2790
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148d8da92ca42e0f0800000000000000
+      internalID: -1089225960188225471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_14
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 2837
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dc53b35a1938d30800000000000000
+      internalID: 4432546597111713133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_15
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 2825
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62139bf28adafb90800000000000000
+      internalID: -7207207997551734161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_16
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 2174
+        width: 1231
+        height: 606
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4726c4743f8e3c330800000000000000
+      internalID: 3730081047963787892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_17
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2773
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41636ba7233462d0800000000000000
+      internalID: -3286445582601461429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_18
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 2692
+        width: 22
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49367837ef08ccee0800000000000000
+      internalID: -1239473967085427820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_19
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2649
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167b60ced5db7c080800000000000000
+      internalID: -9167150305399883935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_20
+      rect:
+        serializedVersion: 2
+        x: 3728
+        y: 2610
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ee8aead5b9f5ad0800000000000000
+      internalID: -2711277623989178851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_21
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 2450
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2582f04c45cc1ae60800000000000000
+      internalID: 7971877479861135442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_22
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 2141
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b7c9a4d49d9deb0800000000000000
+      internalID: -4694482210569553117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_23
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1890
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19008d07f970194f0800000000000000
+      internalID: -823868875457691503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_24
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1717
+        width: 312
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4077e79c0d5acc500800000000000000
+      internalID: 417891181590902532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_25
+      rect:
+        serializedVersion: 2
+        x: 2704
+        y: 1704
+        width: 346
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5f52dee73c03910800000000000000
+      internalID: 1815165599742293483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_26
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1084
+        width: 850
+        height: 751
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4be55123375e1f70800000000000000
+      internalID: 9159854569232395086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_27
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1699
+        width: 455
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5975a4f9d8bf63b80800000000000000
+      internalID: -8415262268013783147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_28
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1694
+        width: 253
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41c0fd1471853170800000000000000
+      internalID: 8157568635770028364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_29
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 1713
+        width: 276
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b355fef11f68c8540800000000000000
+      internalID: 5011528855537538363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_30
+      rect:
+        serializedVersion: 2
+        x: 3226
+        y: 1689
+        width: 393
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b861d484af23bb7c0800000000000000
+      internalID: -4054590988980775285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_31
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1589
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3973fb79e17f5a580800000000000000
+      internalID: -8816368984740907117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_32
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 93
+        width: 754
+        height: 937
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656f1a5b47ccea690800000000000000
+      internalID: -7588903520437143978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_33
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 921
+        width: 1085
+        height: 558
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b500b6e60d0e3ccb0800000000000000
+      internalID: -4844781588310196133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_34
+      rect:
+        serializedVersion: 2
+        x: 2681
+        y: 908
+        width: 1216
+        height: 579
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480a3bd106777af80800000000000000
+      internalID: -8095370550476300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_35
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 656
+        width: 96
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74063d8b657f033f0800000000000000
+      internalID: -922965971770843065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_36
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 480
+        width: 233
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e231f5dd1a6cb5e0800000000000000
+      internalID: -1892521067026500891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_37
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 491
+        width: 170
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e39637e1510e1d0800000000000000
+      internalID: -3323633304469946754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_38
+      rect:
+        serializedVersion: 2
+        x: 2466
+        y: 494
+        width: 324
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f715828176390a80800000000000000
+      internalID: -8500202960536135689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_39
+      rect:
+        serializedVersion: 2
+        x: 2962
+        y: 487
+        width: 224
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fad9f52bd24e510800000000000000
+      internalID: 1577436013618114379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_40
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 291
+        width: 149
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f18eed00a72709c0800000000000000
+      internalID: -3961153778867076624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_41
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 335
+        width: 106
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfa21036c6284af0800000000000000
+      internalID: -412036733252489250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_42
+      rect:
+        serializedVersion: 2
+        x: 2845
+        y: 253
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ca78435b006ce60800000000000000
+      internalID: 7982068167831170182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_43
+      rect:
+        serializedVersion: 2
+        x: 2858
+        y: 150
+        width: 187
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5c2c0f50a7bfe10800000000000000
+      internalID: 2232512206224934339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_44
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 190
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70fe9ad4cc5a02e0800000000000000
+      internalID: -2158811070819536773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_45
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 217
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0342acec4be84a760800000000000000
+      internalID: 7468250989301736496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_46
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 143
+        width: 69
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7221e867489b08460800000000000000
+      internalID: 7241992179387601447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_47
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 170
+        width: 81
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ef8581a3d6ed610800000000000000
+      internalID: 1647874609948196460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_48
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 190
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381b29493aca6d370800000000000000
+      internalID: 8347048777950081411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_49
+      rect:
+        serializedVersion: 2
+        x: 3473
+        y: 125
+        width: 84
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae18f17569de649e0800000000000000
+      internalID: -1637360184540036630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_50
+      rect:
+        serializedVersion: 2
+        x: 2298
+        y: 119
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11a8d85ba727be50800000000000000
+      internalID: 6824967377186758940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_51
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 152
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7588ed9eab099e1a0800000000000000
+      internalID: -6779728631567579049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_52
+      rect:
+        serializedVersion: 2
+        x: 3473
+        y: 172
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1b809d49893fee0800000000000000
+      internalID: -1228470508278205999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_53
+      rect:
+        serializedVersion: 2
+        x: 3558
+        y: 172
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbeed5540d2aa2420800000000000000
+      internalID: 2606074349787934395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_54
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 124
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c72f5474716ae7a0800000000000000
+      internalID: -6347153572028799038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_55
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c298697b1aaa560800000000000000
+      internalID: 7325845553748192362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_56
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 104
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75acf9cd1f5e90e80800000000000000
+      internalID: -8211779618582050217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_57
+      rect:
+        serializedVersion: 2
+        x: 3447
+        y: 107
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521e98bf7adfa2e60800000000000000
+      internalID: 7938436191115403557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_58
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 95
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005deebdb4a779380800000000000000
+      internalID: -8964562067026684672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput & bunga_59
+      rect:
+        serializedVersion: 2
+        x: 3521
+        y: 85
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fe3265237ac7450800000000000000
+      internalID: 6087924630933466919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rumput & bunga_0: 8298014211878830314
+      rumput & bunga_1: -644130527049788422
+      rumput & bunga_10: -2694841535819990073
+      rumput & bunga_11: -5434864503938401184
+      rumput & bunga_12: 1854905578685555229
+      rumput & bunga_13: -1089225960188225471
+      rumput & bunga_14: 4432546597111713133
+      rumput & bunga_15: -7207207997551734161
+      rumput & bunga_16: 3730081047963787892
+      rumput & bunga_17: -3286445582601461429
+      rumput & bunga_18: -1239473967085427820
+      rumput & bunga_19: -9167150305399883935
+      rumput & bunga_2: -3515978882973597162
+      rumput & bunga_20: -2711277623989178851
+      rumput & bunga_21: 7971877479861135442
+      rumput & bunga_22: -4694482210569553117
+      rumput & bunga_23: -823868875457691503
+      rumput & bunga_24: 417891181590902532
+      rumput & bunga_25: 1815165599742293483
+      rumput & bunga_26: 9159854569232395086
+      rumput & bunga_27: -8415262268013783147
+      rumput & bunga_28: 8157568635770028364
+      rumput & bunga_29: 5011528855537538363
+      rumput & bunga_3: 4608793410017533788
+      rumput & bunga_30: -4054590988980775285
+      rumput & bunga_31: -8816368984740907117
+      rumput & bunga_32: -7588903520437143978
+      rumput & bunga_33: -4844781588310196133
+      rumput & bunga_34: -8095370550476300156
+      rumput & bunga_35: -922965971770843065
+      rumput & bunga_36: -1892521067026500891
+      rumput & bunga_37: -3323633304469946754
+      rumput & bunga_38: -8500202960536135689
+      rumput & bunga_39: 1577436013618114379
+      rumput & bunga_4: 5139075214230712056
+      rumput & bunga_40: -3961153778867076624
+      rumput & bunga_41: -412036733252489250
+      rumput & bunga_42: 7982068167831170182
+      rumput & bunga_43: 2232512206224934339
+      rumput & bunga_44: -2158811070819536773
+      rumput & bunga_45: 7468250989301736496
+      rumput & bunga_46: 7241992179387601447
+      rumput & bunga_47: 1647874609948196460
+      rumput & bunga_48: 8347048777950081411
+      rumput & bunga_49: -1637360184540036630
+      rumput & bunga_5: 6433574870810763833
+      rumput & bunga_50: 6824967377186758940
+      rumput & bunga_51: -6779728631567579049
+      rumput & bunga_52: -1228470508278205999
+      rumput & bunga_53: 2606074349787934395
+      rumput & bunga_54: -6347153572028799038
+      rumput & bunga_55: 7325845553748192362
+      rumput & bunga_56: -8211779618582050217
+      rumput & bunga_57: 7938436191115403557
+      rumput & bunga_58: -8964562067026684672
+      rumput & bunga_59: 6087924630933466919
+      rumput & bunga_6: -2448876531158476888
+      rumput & bunga_7: -1260255168482997462
+      rumput & bunga_8: 2547617766891178441
+      rumput & bunga_9: -853738563317074449
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,46 +1,82 @@
 fileFormatVersion: 2
-guid: 37312492deb5a214d8283c591a68e3bc
+guid: 1e2c5612f7a15d34fa8b74294edd834f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 645057606149309027
-    second: ground (1) (1) 1_0
+      213: 8023332964074821981
+    second: ground bawah_0
   - first:
-      213: 7309129991618773885
-    second: ground (1) (1) 1_1
+      213: -695439768445218226
+    second: ground bawah_1
   - first:
-      213: -2177738389406583015
-    second: ground (1) (1) 1_2
+      213: 5741318722535755240
+    second: ground bawah_2
   - first:
-      213: -2312052159743139743
-    second: ground (1) (1) 1_3
+      213: 8232104127194424991
+    second: ground bawah_3
   - first:
-      213: -8944009427466124520
-    second: ground (1) (1) 1_4
+      213: -4366598197137637777
+    second: ground bawah_4
   - first:
-      213: -7367782806457687018
-    second: ground (1) (1) 1_5
+      213: 4728484367752195044
+    second: ground bawah_5
   - first:
-      213: 621818267397805762
-    second: ground (1) (1) 1_6
+      213: 5333300210988705054
+    second: ground bawah_6
   - first:
-      213: 8331315247401101559
-    second: ground (1) (1) 1_7
+      213: -2285370937660077887
+    second: ground bawah_7
   - first:
-      213: -1231231298502926727
-    second: ground (1) (1) 1_8
+      213: 8800729378315767513
+    second: ground bawah_8
   - first:
-      213: 4684121585568823962
-    second: ground (1) (1) 1_9
+      213: -83636091651190578
+    second: ground bawah_9
   - first:
-      213: 4774711559052683199
-    second: ground (1) (1) 1_10
+      213: 7140112942098874117
+    second: ground bawah_10
   - first:
-      213: 413028437613016077
-    second: ground (1) (1) 1_11
+      213: -3616763483310068269
+    second: ground bawah_11
   - first:
-      213: 3738053433545277402
-    second: ground (1) (1) 1_12
+      213: -7296624250057354802
+    second: ground bawah_12
+  - first:
+      213: 6597721245965738573
+    second: ground bawah_13
+  - first:
+      213: -1416857718522192838
+    second: ground bawah_14
+  - first:
+      213: 2754855623516296
+    second: ground bawah_15
+  - first:
+      213: 8703192100449527378
+    second: ground bawah_16
+  - first:
+      213: 7648784028175404770
+    second: ground bawah_17
+  - first:
+      213: -7686326545871241996
+    second: ground bawah_18
+  - first:
+      213: 4294734020952865920
+    second: ground bawah_19
+  - first:
+      213: 4727211390847551754
+    second: ground bawah_20
+  - first:
+      213: -3435332749435912365
+    second: ground bawah_21
+  - first:
+      213: 3932311643100483598
+    second: ground bawah_22
+  - first:
+      213: 2413997952765941968
+    second: ground bawah_23
+  - first:
+      213: -2898114953328230992
+    second: ground bawah_24
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -136,13 +172,35 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ground (1) (1) 1_2
+      name: ground bawah_2
       rect:
         serializedVersion: 2
-        x: 51
+        x: 2629
+        y: 3033
+        width: 1388
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed0b0795f24daf40800000000000000
+      internalID: 5741318722535755240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground bawah_7
+      rect:
+        serializedVersion: 2
+        x: 58
         y: 2959
-        width: 2527
-        height: 876
+        width: 2474
+        height: 802
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -151,42 +209,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 91770b5197e17c1e0800000000000000
-      internalID: -2177738389406583015
+      spriteID: 1c805c89d3bb840e0800000000000000
+      internalID: -2285370937660077887
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ground (1) (1) 1_3
-      rect:
-        serializedVersion: 2
-        x: 2497
-        y: 3027
-        width: 1389
-        height: 778
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 160e55c7fc0f9efd0800000000000000
-      internalID: -2312052159743139743
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ground (1) (1) 1_4
+      name: ground bawah_13
       rect:
         serializedVersion: 2
         x: 160
-        y: 2024
+        y: 1988
         width: 2414
-        height: 823
+        height: 762
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,20 +231,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 813032820de70e380800000000000000
-      internalID: -8944009427466124520
+      spriteID: d42e5d85480df8b50800000000000000
+      internalID: 6597721245965738573
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ground (1) (1) 1_5
+      name: ground bawah_14
       rect:
         serializedVersion: 2
-        x: 2717
+        x: 2763
         y: 2151
-        width: 1183
-        height: 606
+        width: 1134
+        height: 570
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -217,20 +253,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 614ebded29060c990800000000000000
-      internalID: -7367782806457687018
+      spriteID: a3cd63e696f465ce0800000000000000
+      internalID: -1416857718522192838
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ground (1) (1) 1_7
+      name: ground bawah_16
       rect:
         serializedVersion: 2
-        x: 263
-        y: 1020
+        x: 59
+        y: 1157
         width: 2299
-        height: 855
+        height: 781
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -239,20 +275,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7f863298317ce9370800000000000000
-      internalID: 8331315247401101559
+      spriteID: 256a7479a13f7c870800000000000000
+      internalID: 8703192100449527378
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ground (1) (1) 1_8
+      name: ground bawah_19
       rect:
         serializedVersion: 2
         x: 2501
         y: 1510
         width: 1558
-        height: 399
+        height: 329
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -261,41 +297,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 97ed36848a9c9eee0800000000000000
-      internalID: -1231231298502926727
+      spriteID: 08c3eab66d5f99b30800000000000000
+      internalID: 4294734020952865920
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ground (1) (1) 1_10
-      rect:
-        serializedVersion: 2
-        x: 2858
-        y: 601
-        width: 1019
-        height: 680
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fb7694e8dde234240800000000000000
-      internalID: 4774711559052683199
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ground (1) (1) 1_12
+      name: ground bawah_20
       rect:
         serializedVersion: 2
         x: 343
         y: 129
-        width: 2201
+        width: 2175
         height: 890
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -305,8 +319,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: adf35e1facb30e330800000000000000
-      internalID: 3738053433545277402
+      spriteID: a0906a1d6bd6a9140800000000000000
+      internalID: 4727211390847551754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground bawah_22
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 601
+        width: 957
+        height: 638
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e001329ea90629630800000000000000
+      internalID: 3932311643100483598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground bawah_23
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 556
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8522f195e308120800000000000000
+      internalID: 2413997952765941968
       vertices: []
       indices: 
       edges: []
@@ -315,7 +373,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: d2a9e84444db09049a7c6a99b5a27669
+    spriteID: a626631bc274a734a8122fc21265f6fb
     internalID: 0
     vertices: []
     indices: 
@@ -325,19 +383,31 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ground (1) (1) 1_0: 645057606149309027
-      ground (1) (1) 1_1: 7309129991618773885
-      ground (1) (1) 1_10: 4774711559052683199
-      ground (1) (1) 1_11: 413028437613016077
-      ground (1) (1) 1_12: 3738053433545277402
-      ground (1) (1) 1_2: -2177738389406583015
-      ground (1) (1) 1_3: -2312052159743139743
-      ground (1) (1) 1_4: -8944009427466124520
-      ground (1) (1) 1_5: -7367782806457687018
-      ground (1) (1) 1_6: 621818267397805762
-      ground (1) (1) 1_7: 8331315247401101559
-      ground (1) (1) 1_8: -1231231298502926727
-      ground (1) (1) 1_9: 4684121585568823962
+      ground bawah_0: 8023332964074821981
+      ground bawah_1: -695439768445218226
+      ground bawah_10: 7140112942098874117
+      ground bawah_11: -3616763483310068269
+      ground bawah_12: -7296624250057354802
+      ground bawah_13: 6597721245965738573
+      ground bawah_14: -1416857718522192838
+      ground bawah_15: 2754855623516296
+      ground bawah_16: 8703192100449527378
+      ground bawah_17: 7648784028175404770
+      ground bawah_18: -7686326545871241996
+      ground bawah_19: 4294734020952865920
+      ground bawah_2: 5741318722535755240
+      ground bawah_20: 4727211390847551754
+      ground bawah_21: -3435332749435912365
+      ground bawah_22: 3932311643100483598
+      ground bawah_23: 2413997952765941968
+      ground bawah_24: -2898114953328230992
+      ground bawah_3: 8232104127194424991
+      ground bawah_4: -4366598197137637777
+      ground bawah_5: 4728484367752195044
+      ground bawah_6: 5333300210988705054
+      ground bawah_7: -2285370937660077887
+      ground bawah_8: 8800729378315767513
+      ground bawah_9: -83636091651190578
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
