@@ -39,7 +39,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
   m_ScaleCurves:
   - curve:
       serializedVersion: 2
@@ -65,7 +65,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
   m_FloatCurves:
   - serializedVersion: 2
     curve:
@@ -84,7 +84,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Enabled
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 212
     script: {fileID: 0}
     flags: 0
@@ -119,7 +119,7 @@ AnimationClip:
     - time: 0.5
       value: {fileID: -2371922074232249731, guid: ea226fc4f7e54794582eb97138fe6ab3, type: 3}
     attribute: m_Sprite
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 212
     script: {fileID: 0}
     flags: 2
@@ -131,7 +131,7 @@ AnimationClip:
   m_ClipBindingConstant:
     genericBindings:
     - serializedVersion: 2
-      path: 3093009475
+      path: 3386413851
       attribute: 1
       script: {fileID: 0}
       typeID: 4
@@ -140,7 +140,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 3093009475
+      path: 3386413851
       attribute: 3
       script: {fileID: 0}
       typeID: 4
@@ -149,7 +149,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 3093009475
+      path: 3386413851
       attribute: 3305885265
       script: {fileID: 0}
       typeID: 212
@@ -167,7 +167,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 3093009475
+      path: 3386413851
       attribute: 0
       script: {fileID: 0}
       typeID: 212
@@ -213,27 +213,6 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 1
-        inSlope: Infinity
-        outSlope: Infinity
-        tangentMode: 103
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    attribute: m_Enabled
-    path: Slash sfx
-    classID: 212
-    script: {fileID: 0}
-    flags: 0
-  - serializedVersion: 2
-    curve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
         value: 0.36
         inSlope: 0
         outSlope: 0
@@ -254,7 +233,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.x
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -284,7 +263,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.y
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -314,7 +293,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.z
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -344,7 +323,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.x
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -374,7 +353,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.y
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -404,8 +383,29 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalScale.z
-    path: Slash sfx
+    path: SlashPivot/Slash sfx
     classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: Infinity
+        outSlope: Infinity
+        tangentMode: 103
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Enabled
+    path: SlashPivot/Slash sfx
+    classID: 212
     script: {fileID: 0}
     flags: 0
   m_EulerEditorCurves: []
