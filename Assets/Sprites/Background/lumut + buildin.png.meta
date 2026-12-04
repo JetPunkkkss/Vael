@@ -1,0 +1,2187 @@
+fileFormatVersion: 2
+guid: 24232fb03c680704f963ebb58a1de861
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4878505191229914840
+    second: lumut + buildin_0
+  - first:
+      213: 6386543989894477623
+    second: lumut + buildin_1
+  - first:
+      213: 229036094550438838
+    second: lumut + buildin_2
+  - first:
+      213: -1207069017931184366
+    second: lumut + buildin_3
+  - first:
+      213: -2727422498172345266
+    second: lumut + buildin_4
+  - first:
+      213: 2386763957636666620
+    second: lumut + buildin_5
+  - first:
+      213: -2736808291614945699
+    second: lumut + buildin_6
+  - first:
+      213: -7362314211686139219
+    second: lumut + buildin_7
+  - first:
+      213: 6197286147310316615
+    second: lumut + buildin_8
+  - first:
+      213: 3002262476736076449
+    second: lumut + buildin_9
+  - first:
+      213: -2591892689692778860
+    second: lumut + buildin_10
+  - first:
+      213: 5129945261063859503
+    second: lumut + buildin_11
+  - first:
+      213: 6312987365112767107
+    second: lumut + buildin_12
+  - first:
+      213: -4973761709577288276
+    second: lumut + buildin_13
+  - first:
+      213: 8728976134919234178
+    second: lumut + buildin_14
+  - first:
+      213: -4379087387880672861
+    second: lumut + buildin_15
+  - first:
+      213: -3022745593475331784
+    second: lumut + buildin_16
+  - first:
+      213: -2160144972757112649
+    second: lumut + buildin_17
+  - first:
+      213: 868169570972398096
+    second: lumut + buildin_18
+  - first:
+      213: -1046221870271021310
+    second: lumut + buildin_19
+  - first:
+      213: 2681281754067368201
+    second: lumut + buildin_20
+  - first:
+      213: 6324145912297147488
+    second: lumut + buildin_21
+  - first:
+      213: 8369517926386980118
+    second: lumut + buildin_22
+  - first:
+      213: 5697057685543013792
+    second: lumut + buildin_23
+  - first:
+      213: 4464692489367257898
+    second: lumut + buildin_24
+  - first:
+      213: -5783280328120426692
+    second: lumut + buildin_25
+  - first:
+      213: -7940676731435754673
+    second: lumut + buildin_26
+  - first:
+      213: -716697656020395880
+    second: lumut + buildin_27
+  - first:
+      213: 1084470157002825722
+    second: lumut + buildin_28
+  - first:
+      213: 3071825839447690449
+    second: lumut + buildin_29
+  - first:
+      213: -1362505846080690273
+    second: lumut + buildin_30
+  - first:
+      213: -5616244488749611417
+    second: lumut + buildin_31
+  - first:
+      213: 1638396999387294060
+    second: lumut + buildin_32
+  - first:
+      213: -1297830147529533598
+    second: lumut + buildin_33
+  - first:
+      213: -6292520360489665734
+    second: lumut + buildin_34
+  - first:
+      213: -3334698802485462250
+    second: lumut + buildin_35
+  - first:
+      213: 7758009310399375973
+    second: lumut + buildin_36
+  - first:
+      213: -6522723139610839127
+    second: lumut + buildin_37
+  - first:
+      213: -6728181972843832840
+    second: lumut + buildin_38
+  - first:
+      213: -192715287487441030
+    second: lumut + buildin_39
+  - first:
+      213: -6370231595267947652
+    second: lumut + buildin_40
+  - first:
+      213: -8998758994245892543
+    second: lumut + buildin_41
+  - first:
+      213: 8551660343334287863
+    second: lumut + buildin_42
+  - first:
+      213: 8668729879532847790
+    second: lumut + buildin_43
+  - first:
+      213: -2911465053720688790
+    second: lumut + buildin_44
+  - first:
+      213: 8201455959744820996
+    second: lumut + buildin_45
+  - first:
+      213: 6753463226922498351
+    second: lumut + buildin_46
+  - first:
+      213: -7704415529613676693
+    second: lumut + buildin_47
+  - first:
+      213: 7528304644051086227
+    second: lumut + buildin_48
+  - first:
+      213: 8811704497125441535
+    second: lumut + buildin_49
+  - first:
+      213: 1093380677748910084
+    second: lumut + buildin_50
+  - first:
+      213: -7534815372880935471
+    second: lumut + buildin_51
+  - first:
+      213: 4963994282035812376
+    second: lumut + buildin_52
+  - first:
+      213: 4413655026382514398
+    second: lumut + buildin_53
+  - first:
+      213: 494505911376944689
+    second: lumut + buildin_54
+  - first:
+      213: -4652818386734937483
+    second: lumut + buildin_55
+  - first:
+      213: -5986842144536025273
+    second: lumut + buildin_56
+  - first:
+      213: 5892899668464621593
+    second: lumut + buildin_57
+  - first:
+      213: 8790061929452759691
+    second: lumut + buildin_58
+  - first:
+      213: 6166750696302048147
+    second: lumut + buildin_59
+  - first:
+      213: 6585511499656768117
+    second: lumut + buildin_60
+  - first:
+      213: -2733580239838959458
+    second: lumut + buildin_61
+  - first:
+      213: -4351776850201180340
+    second: lumut + buildin_62
+  - first:
+      213: 3764687373924762938
+    second: lumut + buildin_63
+  - first:
+      213: 3994670806134356572
+    second: lumut + buildin_64
+  - first:
+      213: -2960110942121966095
+    second: lumut + buildin_65
+  - first:
+      213: -1105334700534328482
+    second: lumut + buildin_66
+  - first:
+      213: 7131393353293302937
+    second: lumut + buildin_67
+  - first:
+      213: -1045447396333046124
+    second: lumut + buildin_68
+  - first:
+      213: -7723855939970387924
+    second: lumut + buildin_69
+  - first:
+      213: -7653935131439091233
+    second: lumut + buildin_70
+  - first:
+      213: 3179429697430131786
+    second: lumut + buildin_71
+  - first:
+      213: -7036278418054532906
+    second: lumut + buildin_72
+  - first:
+      213: -8119733000873833381
+    second: lumut + buildin_73
+  - first:
+      213: 8947924985622457620
+    second: lumut + buildin_74
+  - first:
+      213: 4109095630311186949
+    second: lumut + buildin_75
+  - first:
+      213: 317394469715022459
+    second: lumut + buildin_76
+  - first:
+      213: 9069213911177399632
+    second: lumut + buildin_77
+  - first:
+      213: 2703705191012061618
+    second: lumut + buildin_78
+  - first:
+      213: 140277151277953188
+    second: lumut + buildin_79
+  - first:
+      213: 2398856868820119560
+    second: lumut + buildin_80
+  - first:
+      213: 5568815868875044870
+    second: lumut + buildin_81
+  - first:
+      213: -5607604947831573392
+    second: lumut + buildin_82
+  - first:
+      213: -2815083823469483200
+    second: lumut + buildin_83
+  - first:
+      213: -1343804727396999380
+    second: lumut + buildin_84
+  - first:
+      213: 1855704365981244714
+    second: lumut + buildin_85
+  - first:
+      213: -3930937098226385632
+    second: lumut + buildin_86
+  - first:
+      213: -8028302076381347326
+    second: lumut + buildin_87
+  - first:
+      213: -8396771102305085766
+    second: lumut + buildin_88
+  - first:
+      213: 6820722832521971839
+    second: lumut + buildin_89
+  - first:
+      213: 3260536684974709491
+    second: lumut + buildin_90
+  - first:
+      213: -7307592392347849883
+    second: lumut + buildin_91
+  - first:
+      213: 5576648114744822401
+    second: lumut + buildin_92
+  - first:
+      213: 8949589030324672692
+    second: lumut + buildin_93
+  - first:
+      213: -4237039112376436023
+    second: lumut + buildin_94
+  - first:
+      213: 7691998154026467507
+    second: lumut + buildin_95
+  - first:
+      213: -4650380859763942585
+    second: lumut + buildin_96
+  - first:
+      213: 761571352697509160
+    second: lumut + buildin_97
+  - first:
+      213: -3836023448721210661
+    second: lumut + buildin_98
+  - first:
+      213: 4181149313807760868
+    second: lumut + buildin_99
+  - first:
+      213: -1646731784902231681
+    second: lumut + buildin_100
+  - first:
+      213: 467051377012762913
+    second: lumut + buildin_101
+  - first:
+      213: -431313752597974916
+    second: lumut + buildin_102
+  - first:
+      213: -5519964305686419268
+    second: lumut + buildin_103
+  - first:
+      213: 8416181340469315013
+    second: lumut + buildin_104
+  - first:
+      213: -934101339188841864
+    second: lumut + buildin_105
+  - first:
+      213: 5765523105076723941
+    second: lumut + buildin_106
+  - first:
+      213: 7042107243219133400
+    second: lumut + buildin_107
+  - first:
+      213: -903791252495105012
+    second: lumut + buildin_108
+  - first:
+      213: -4584662024946988593
+    second: lumut + buildin_109
+  - first:
+      213: 9053218486485541399
+    second: lumut + buildin_110
+  - first:
+      213: 4853017332170579084
+    second: lumut + buildin_111
+  - first:
+      213: -8324314356461868404
+    second: lumut + buildin_112
+  - first:
+      213: 2144912865032181042
+    second: lumut + buildin_113
+  - first:
+      213: 7370003186600620890
+    second: lumut + buildin_114
+  - first:
+      213: 3580703484261975430
+    second: lumut + buildin_115
+  - first:
+      213: 6143433911939211650
+    second: lumut + buildin_116
+  - first:
+      213: -2951509804471626027
+    second: lumut + buildin_117
+  - first:
+      213: -4672582700640621274
+    second: lumut + buildin_118
+  - first:
+      213: 4942094694302259131
+    second: lumut + buildin_119
+  - first:
+      213: -70083832177889300
+    second: lumut + buildin_120
+  - first:
+      213: -3184765950490917848
+    second: lumut + buildin_121
+  - first:
+      213: 8340637176598587171
+    second: lumut + buildin_122
+  - first:
+      213: -5060586897994120021
+    second: lumut + buildin_123
+  - first:
+      213: -6536291971354077174
+    second: lumut + buildin_124
+  - first:
+      213: 1398112116130865147
+    second: lumut + buildin_125
+  - first:
+      213: 1566265194879349574
+    second: lumut + buildin_126
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lumut + buildin_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 3403
+        width: 528
+        height: 657
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82187d140611c4cb0800000000000000
+      internalID: -4878505191229914840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_1
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 3383
+        width: 412
+        height: 593
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737f014ebef81a850800000000000000
+      internalID: 6386543989894477623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_2
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 3648
+        width: 154
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3fb605d13bd2300800000000000000
+      internalID: 229036094550438838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_3
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 3711
+        width: 497
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21705de9f11af3fe0800000000000000
+      internalID: -1207069017931184366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_4
+      rect:
+        serializedVersion: 2
+        x: 3482
+        y: 3772
+        width: 162
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44670c30bf362ad0800000000000000
+      internalID: -2727422498172345266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_5
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 3664
+        width: 485
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf493a18c2d7f1120800000000000000
+      internalID: 2386763957636666620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_6
+      rect:
+        serializedVersion: 2
+        x: 3289
+        y: 2303
+        width: 597
+        height: 758
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e82f7eb57e40ad0800000000000000
+      internalID: -2736808291614945699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_7
+      rect:
+        serializedVersion: 2
+        x: 3722
+        y: 3709
+        width: 190
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa33af4b3ec3d990800000000000000
+      internalID: -7362314211686139219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_8
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 3329
+        width: 251
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c61e59aee210650800000000000000
+      internalID: 6197286147310316615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_9
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 3221
+        width: 244
+        height: 638
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa9650e0dd2aa920800000000000000
+      internalID: 3002262476736076449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_10
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 3707
+        width: 168
+        height: 219
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e1ee6c45fb70cd0800000000000000
+      internalID: -2591892689692778860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_11
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 3641
+        width: 200
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2de8ea090a313740800000000000000
+      internalID: 5129945261063859503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_16
+      rect:
+        serializedVersion: 2
+        x: 3209
+        y: 3266
+        width: 246
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839868ed5ec0d06d0800000000000000
+      internalID: -3022745593475331784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_21
+      rect:
+        serializedVersion: 2
+        x: 3465
+        y: 3236
+        width: 214
+        height: 469
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cc5325331e3c750800000000000000
+      internalID: 6324145912297147488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_22
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 3213
+        width: 288
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6155f8fd530862470800000000000000
+      internalID: 8369517926386980118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_23
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 3311
+        width: 196
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad43bbd7c3001f40800000000000000
+      internalID: 5697057685543013792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_27
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 3271
+        width: 273
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8989c817747cd06f0800000000000000
+      internalID: -716697656020395880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_28
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 3173
+        width: 210
+        height: 413
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff5aadacdfcc0f00800000000000000
+      internalID: 1084470157002825722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_35
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 3287
+        width: 304
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bfeec6b15c8b1d0800000000000000
+      internalID: -3334698802485462250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_37
+      rect:
+        serializedVersion: 2
+        x: 3720
+        y: 3227
+        width: 221
+        height: 401
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a776470dd1aa75a0800000000000000
+      internalID: -6522723139610839127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_48
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 3132
+        width: 173
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ba695ef29e97860800000000000000
+      internalID: 7528304644051086227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_49
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 2670
+        width: 669
+        height: 606
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffbfd0cd86794a70800000000000000
+      internalID: 8811704497125441535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_53
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2568
+        width: 688
+        height: 675
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8a5a8acd3704d30800000000000000
+      internalID: 4413655026382514398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_56
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 2707
+        width: 455
+        height: 435
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747a7980ac67aeca0800000000000000
+      internalID: -5986842144536025273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_59
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2732
+        width: 458
+        height: 446
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393f97fd513b49550800000000000000
+      internalID: 6166750696302048147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_60
+      rect:
+        serializedVersion: 2
+        x: 2832
+        y: 2231
+        width: 244
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57aaa4141df646b50800000000000000
+      internalID: 6585511499656768117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_62
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 2276
+        width: 550
+        height: 743
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c478dfde2026b93c0800000000000000
+      internalID: -4351776850201180340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_63
+      rect:
+        serializedVersion: 2
+        x: 3019
+        y: 2463
+        width: 152
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a350f2d683bde3430800000000000000
+      internalID: 3764687373924762938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_70
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 2386
+        width: 291
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1b0bcdc82c7c590800000000000000
+      internalID: -7653935131439091233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_71
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 2429
+        width: 160
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4496a7e67a9f1c20800000000000000
+      internalID: 3179429697430131786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_73
+      rect:
+        serializedVersion: 2
+        x: 2648
+        y: 2412
+        width: 254
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c06eb1bd9e05f80800000000000000
+      internalID: -8119733000873833381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_78
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2232
+        width: 407
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b157afdb8d758520800000000000000
+      internalID: 2703705191012061618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_79
+      rect:
+        serializedVersion: 2
+        x: 2193
+        y: 2280
+        width: 401
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0b60c635d52f100800000000000000
+      internalID: 140277151277953188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_81
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 2196
+        width: 236
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608fad32788684d40800000000000000
+      internalID: 5568815868875044870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_85
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1333
+        width: 554
+        height: 710
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d1476f949c0c910800000000000000
+      internalID: 1855704365981244714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_87
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1709
+        width: 499
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20242cb1ccdb59090800000000000000
+      internalID: -8028302076381347326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_89
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 1178
+        width: 247
+        height: 664
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f784ed7474318ae50800000000000000
+      internalID: 6820722832521971839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_90
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 1699
+        width: 144
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa1c0507d0cf3d20800000000000000
+      internalID: 3260536684974709491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_91
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1625
+        width: 196
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b62cabf67369a90800000000000000
+      internalID: -7307592392347849883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_92
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 1230
+        width: 554
+        height: 704
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a87bcf9eb346d40800000000000000
+      internalID: 5576648114744822401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_93
+      rect:
+        serializedVersion: 2
+        x: 2775
+        y: 1616
+        width: 506
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b81c3e5ec3533c70800000000000000
+      internalID: 8949589030324672692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_94
+      rect:
+        serializedVersion: 2
+        x: 3325
+        y: 1139
+        width: 251
+        height: 677
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cabd5740630335c0800000000000000
+      internalID: -4237039112376436023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_95
+      rect:
+        serializedVersion: 2
+        x: 3617
+        y: 1662
+        width: 154
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b045bf21977fba60800000000000000
+      internalID: 7691998154026467507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_96
+      rect:
+        serializedVersion: 2
+        x: 3849
+        y: 1591
+        width: 216
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b9e7f2f37867fb0800000000000000
+      internalID: -4650380859763942585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_97
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 1276
+        width: 274
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82516ac3c15a19a00800000000000000
+      internalID: 761571352697509160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_98
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1161
+        width: 308
+        height: 490
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd247ec5ff4b3cac0800000000000000
+      internalID: -3836023448721210661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_99
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 1276
+        width: 153
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed3162f52d660a30800000000000000
+      internalID: 4181149313807760868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_100
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 1636
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79be889a22a529e0800000000000000
+      internalID: -1646731784902231681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_101
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1227
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129e3bab0cc4b7600800000000000000
+      internalID: 467051377012762913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_102
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 1119
+        width: 163
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7038ad5d6aa30af0800000000000000
+      internalID: -431313752597974916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_103
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1113
+        width: 205
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8a9b2c5b52563b0800000000000000
+      internalID: -5519964305686419268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_104
+      rect:
+        serializedVersion: 2
+        x: 2666
+        y: 1204
+        width: 269
+        height: 371
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5c1fb96584cc470800000000000000
+      internalID: 8416181340469315013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_105
+      rect:
+        serializedVersion: 2
+        x: 2982
+        y: 1131
+        width: 306
+        height: 485
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872be65f7c76903f0800000000000000
+      internalID: -934101339188841864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_106
+      rect:
+        serializedVersion: 2
+        x: 3626
+        y: 1237
+        width: 163
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0c76e87b0430050800000000000000
+      internalID: 5765523105076723941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_107
+      rect:
+        serializedVersion: 2
+        x: 3850
+        y: 1088
+        width: 217
+        height: 439
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3284e1a379ab160800000000000000
+      internalID: 7042107243219133400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_108
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 532
+        width: 669
+        height: 698
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c048ce3f4a61573f0800000000000000
+      internalID: -903791252495105012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_110
+      rect:
+        serializedVersion: 2
+        x: 3626
+        y: 1085
+        width: 163
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71268f85f3e73ad70800000000000000
+      internalID: 9053218486485541399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_112
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 671
+        width: 435
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ae76862381a7c80800000000000000
+      internalID: -8324314356461868404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_113
+      rect:
+        serializedVersion: 2
+        x: 2147
+        y: 532
+        width: 680
+        height: 606
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2359862f2e244cd10800000000000000
+      internalID: 2144912865032181042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_114
+      rect:
+        serializedVersion: 2
+        x: 2906
+        y: 588
+        width: 451
+        height: 459
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53b3daa9d2874660800000000000000
+      internalID: 7370003186600620890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_115
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 236
+        width: 591
+        height: 741
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6854079f8d631b130800000000000000
+      internalID: 3580703484261975430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_117
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 148
+        width: 387
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6d26978712a07d0800000000000000
+      internalID: -2951509804471626027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_118
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 317
+        width: 272
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d2ea84ac6a72fb0800000000000000
+      internalID: -4672582700640621274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_119
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 364
+        width: 150
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb79a3ca0f8d59440800000000000000
+      internalID: 4942094694302259131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_120
+      rect:
+        serializedVersion: 2
+        x: 2748
+        y: 242
+        width: 293
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefe98e3023070ff0800000000000000
+      internalID: -70083832177889300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_121
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 289
+        width: 172
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824ca3cdd307dc3d0800000000000000
+      internalID: -3184765950490917848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_122
+      rect:
+        serializedVersion: 2
+        x: 3438
+        y: 164
+        width: 583
+        height: 753
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327639f4255efb370800000000000000
+      internalID: 8340637176598587171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_123
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 110
+        width: 214
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba48016470f25c9b0800000000000000
+      internalID: -5060586897994120021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_124
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 184
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08d333351d6a45a0800000000000000
+      internalID: -6536291971354077174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_125
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 77
+        width: 406
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff5626ef87176310800000000000000
+      internalID: 1398112116130865147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumut + buildin_126
+      rect:
+        serializedVersion: 2
+        x: 2956
+        y: 39
+        width: 235
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64377d475ed7cb510800000000000000
+      internalID: 1566265194879349574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 404fc5df54fad9048887a36fc9c93992
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lumut + buildin_0: -4878505191229914840
+      lumut + buildin_1: 6386543989894477623
+      lumut + buildin_10: -2591892689692778860
+      lumut + buildin_100: -1646731784902231681
+      lumut + buildin_101: 467051377012762913
+      lumut + buildin_102: -431313752597974916
+      lumut + buildin_103: -5519964305686419268
+      lumut + buildin_104: 8416181340469315013
+      lumut + buildin_105: -934101339188841864
+      lumut + buildin_106: 5765523105076723941
+      lumut + buildin_107: 7042107243219133400
+      lumut + buildin_108: -903791252495105012
+      lumut + buildin_109: -4584662024946988593
+      lumut + buildin_11: 5129945261063859503
+      lumut + buildin_110: 9053218486485541399
+      lumut + buildin_111: 4853017332170579084
+      lumut + buildin_112: -8324314356461868404
+      lumut + buildin_113: 2144912865032181042
+      lumut + buildin_114: 7370003186600620890
+      lumut + buildin_115: 3580703484261975430
+      lumut + buildin_116: 6143433911939211650
+      lumut + buildin_117: -2951509804471626027
+      lumut + buildin_118: -4672582700640621274
+      lumut + buildin_119: 4942094694302259131
+      lumut + buildin_12: 6312987365112767107
+      lumut + buildin_120: -70083832177889300
+      lumut + buildin_121: -3184765950490917848
+      lumut + buildin_122: 8340637176598587171
+      lumut + buildin_123: -5060586897994120021
+      lumut + buildin_124: -6536291971354077174
+      lumut + buildin_125: 1398112116130865147
+      lumut + buildin_126: 1566265194879349574
+      lumut + buildin_13: -4973761709577288276
+      lumut + buildin_14: 8728976134919234178
+      lumut + buildin_15: -4379087387880672861
+      lumut + buildin_16: -3022745593475331784
+      lumut + buildin_17: -2160144972757112649
+      lumut + buildin_18: 868169570972398096
+      lumut + buildin_19: -1046221870271021310
+      lumut + buildin_2: 229036094550438838
+      lumut + buildin_20: 2681281754067368201
+      lumut + buildin_21: 6324145912297147488
+      lumut + buildin_22: 8369517926386980118
+      lumut + buildin_23: 5697057685543013792
+      lumut + buildin_24: 4464692489367257898
+      lumut + buildin_25: -5783280328120426692
+      lumut + buildin_26: -7940676731435754673
+      lumut + buildin_27: -716697656020395880
+      lumut + buildin_28: 1084470157002825722
+      lumut + buildin_29: 3071825839447690449
+      lumut + buildin_3: -1207069017931184366
+      lumut + buildin_30: -1362505846080690273
+      lumut + buildin_31: -5616244488749611417
+      lumut + buildin_32: 1638396999387294060
+      lumut + buildin_33: -1297830147529533598
+      lumut + buildin_34: -6292520360489665734
+      lumut + buildin_35: -3334698802485462250
+      lumut + buildin_36: 7758009310399375973
+      lumut + buildin_37: -6522723139610839127
+      lumut + buildin_38: -6728181972843832840
+      lumut + buildin_39: -192715287487441030
+      lumut + buildin_4: -2727422498172345266
+      lumut + buildin_40: -6370231595267947652
+      lumut + buildin_41: -8998758994245892543
+      lumut + buildin_42: 8551660343334287863
+      lumut + buildin_43: 8668729879532847790
+      lumut + buildin_44: -2911465053720688790
+      lumut + buildin_45: 8201455959744820996
+      lumut + buildin_46: 6753463226922498351
+      lumut + buildin_47: -7704415529613676693
+      lumut + buildin_48: 7528304644051086227
+      lumut + buildin_49: 8811704497125441535
+      lumut + buildin_5: 2386763957636666620
+      lumut + buildin_50: 1093380677748910084
+      lumut + buildin_51: -7534815372880935471
+      lumut + buildin_52: 4963994282035812376
+      lumut + buildin_53: 4413655026382514398
+      lumut + buildin_54: 494505911376944689
+      lumut + buildin_55: -4652818386734937483
+      lumut + buildin_56: -5986842144536025273
+      lumut + buildin_57: 5892899668464621593
+      lumut + buildin_58: 8790061929452759691
+      lumut + buildin_59: 6166750696302048147
+      lumut + buildin_6: -2736808291614945699
+      lumut + buildin_60: 6585511499656768117
+      lumut + buildin_61: -2733580239838959458
+      lumut + buildin_62: -4351776850201180340
+      lumut + buildin_63: 3764687373924762938
+      lumut + buildin_64: 3994670806134356572
+      lumut + buildin_65: -2960110942121966095
+      lumut + buildin_66: -1105334700534328482
+      lumut + buildin_67: 7131393353293302937
+      lumut + buildin_68: -1045447396333046124
+      lumut + buildin_69: -7723855939970387924
+      lumut + buildin_7: -7362314211686139219
+      lumut + buildin_70: -7653935131439091233
+      lumut + buildin_71: 3179429697430131786
+      lumut + buildin_72: -7036278418054532906
+      lumut + buildin_73: -8119733000873833381
+      lumut + buildin_74: 8947924985622457620
+      lumut + buildin_75: 4109095630311186949
+      lumut + buildin_76: 317394469715022459
+      lumut + buildin_77: 9069213911177399632
+      lumut + buildin_78: 2703705191012061618
+      lumut + buildin_79: 140277151277953188
+      lumut + buildin_8: 6197286147310316615
+      lumut + buildin_80: 2398856868820119560
+      lumut + buildin_81: 5568815868875044870
+      lumut + buildin_82: -5607604947831573392
+      lumut + buildin_83: -2815083823469483200
+      lumut + buildin_84: -1343804727396999380
+      lumut + buildin_85: 1855704365981244714
+      lumut + buildin_86: -3930937098226385632
+      lumut + buildin_87: -8028302076381347326
+      lumut + buildin_88: -8396771102305085766
+      lumut + buildin_89: 6820722832521971839
+      lumut + buildin_9: 3002262476736076449
+      lumut + buildin_90: 3260536684974709491
+      lumut + buildin_91: -7307592392347849883
+      lumut + buildin_92: 5576648114744822401
+      lumut + buildin_93: 8949589030324672692
+      lumut + buildin_94: -4237039112376436023
+      lumut + buildin_95: 7691998154026467507
+      lumut + buildin_96: -4650380859763942585
+      lumut + buildin_97: 761571352697509160
+      lumut + buildin_98: -3836023448721210661
+      lumut + buildin_99: 4181149313807760868
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,115 +1,97 @@
 fileFormatVersion: 2
-guid: 802a81388c6dee54c8af25efd56fac02
+guid: 323c66c3636ac1943a01d68426459a6a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3872455598135544455
-    second: rumput burem_0
+      213: -8866671790238039699
+    second: gunung bg_0
   - first:
-      213: -6690561977764290650
-    second: rumput burem_1
+      213: -3601583371706164627
+    second: gunung bg_1
   - first:
-      213: -1830711423141287998
-    second: rumput burem_2
+      213: 2729390364976622446
+    second: gunung bg_2
   - first:
-      213: 8788159909486781438
-    second: rumput burem_3
+      213: -7988855852299539937
+    second: gunung bg_3
   - first:
-      213: -4167621381544258013
-    second: rumput burem_4
+      213: 3549748206341929963
+    second: gunung bg_4
   - first:
-      213: -5200771038106896118
-    second: rumput burem_5
+      213: -5683675973362344770
+    second: gunung bg_5
   - first:
-      213: 4919383390812726257
-    second: rumput burem_6
+      213: 7148045674926305937
+    second: gunung bg_6
   - first:
-      213: 7283075745612916060
-    second: rumput burem_7
+      213: 4110746363293123392
+    second: gunung bg_7
   - first:
-      213: 3277788687618448504
-    second: rumput burem_8
+      213: 9119631300547609533
+    second: gunung bg_8
   - first:
-      213: -7670720474967634703
-    second: rumput burem_9
+      213: -7143417480267123931
+    second: gunung bg_9
   - first:
-      213: 3153446409334460395
-    second: rumput burem_10
+      213: 4928955567608240718
+    second: gunung bg_10
   - first:
-      213: -119612523144802486
-    second: rumput burem_11
+      213: 3267087020356972265
+    second: gunung bg_11
   - first:
-      213: 4760998689339282144
-    second: rumput burem_12
+      213: -2400501522677157319
+    second: gunung bg_12
   - first:
-      213: 4103950069892282339
-    second: rumput burem_13
+      213: 9079618579202819902
+    second: gunung bg_13
   - first:
-      213: 2413283418949652488
-    second: rumput burem_14
+      213: -873913887997012783
+    second: gunung bg_14
   - first:
-      213: 4530671788114353899
-    second: rumput burem_15
+      213: -450755843980812113
+    second: gunung bg_15
   - first:
-      213: -1779465389018964987
-    second: rumput burem_16
+      213: -9043929708620093648
+    second: gunung bg_16
   - first:
-      213: -8694663108892927429
-    second: rumput burem_17
+      213: -1433998935233208852
+    second: gunung bg_17
   - first:
-      213: -8976323974204088293
-    second: rumput burem_18
+      213: -3640434243617700003
+    second: gunung bg_18
   - first:
-      213: 4753925084985969940
-    second: rumput burem_19
+      213: -1371079766295354486
+    second: gunung bg_19
   - first:
-      213: -4052716805429249529
-    second: rumput burem_20
+      213: 5442929822110303957
+    second: gunung bg_20
   - first:
-      213: 8403993034783418238
-    second: rumput burem_21
+      213: 5222379375713673733
+    second: gunung bg_21
   - first:
-      213: 629032366620957486
-    second: rumput burem_22
+      213: 6479099840408550975
+    second: gunung bg_22
   - first:
-      213: -4903195266054037692
-    second: rumput burem_23
+      213: -5737966349352383120
+    second: gunung bg_23
   - first:
-      213: 2153955438991210726
-    second: rumput burem_24
+      213: 8746010192784582015
+    second: gunung bg_24
   - first:
-      213: -2600757808795037323
-    second: rumput burem_25
+      213: 7639624394155667329
+    second: gunung bg_25
   - first:
-      213: -1271752630599947744
-    second: rumput burem_26
+      213: 6440043727007604525
+    second: gunung bg_26
   - first:
-      213: 4320475974371664586
-    second: rumput burem_27
+      213: 6750579936108243371
+    second: gunung bg_27
   - first:
-      213: 2376731332363928946
-    second: rumput burem_28
+      213: -2030845420492779437
+    second: gunung bg_28
   - first:
-      213: 3350831079678318105
-    second: rumput burem_29
-  - first:
-      213: -2599034393285665880
-    second: rumput burem_30
-  - first:
-      213: 2952056173803577568
-    second: rumput burem_31
-  - first:
-      213: 995116256954812762
-    second: rumput burem_32
-  - first:
-      213: -8443329006982064244
-    second: rumput burem_33
-  - first:
-      213: 5294049320060233793
-    second: rumput burem_34
-  - first:
-      213: -286957095740519382
-    second: rumput burem_35
+      213: -4732615721084054527
+    second: gunung bg_29
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -205,13 +187,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: rumput burem_0
+      name: gunung bg_0
       rect:
         serializedVersion: 2
-        x: 102
-        y: 3003
-        width: 1281
-        height: 956
+        x: 108
+        y: 3503
+        width: 1085
+        height: 468
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -220,20 +202,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 97578a09626424ac0800000000000000
-      internalID: -3872455598135544455
+      spriteID: d6182e20cf043f480800000000000000
+      internalID: -8866671790238039699
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_1
+      name: gunung bg_2
       rect:
         serializedVersion: 2
-        x: 1463
-        y: 3035
-        width: 1124
-        height: 960
+        x: 3202
+        y: 3597
+        width: 706
+        height: 433
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -242,20 +224,108 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6afdf9f44595623a0800000000000000
-      internalID: -6690561977764290650
+      spriteID: e6b2ec5731eb0e520800000000000000
+      internalID: 2729390364976622446
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_2
+      name: gunung bg_3
       rect:
         serializedVersion: 2
-        x: 2723
+        x: 1303
+        y: 3600
+        width: 823
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aa2e9dde1e12190800000000000000
+      internalID: -7988855852299539937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_4
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 3691
+        width: 849
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb3711bf2d334130800000000000000
+      internalID: 3549748206341929963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_5
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 3008
+        width: 926
+        height: 437
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc905dc0d68f11b0800000000000000
+      internalID: -5683675973362344770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_6
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 3131
+        width: 774
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192ff3c5ba5f23360800000000000000
+      internalID: 7148045674926305937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_7
+      rect:
+        serializedVersion: 2
+        x: 2298
         y: 3110
-        width: 1130
-        height: 828
+        width: 626
+        height: 215
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -264,20 +334,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2c7e96109a10896e0800000000000000
-      internalID: -1830711423141287998
+      spriteID: 043c0d9a90e4c0930800000000000000
+      internalID: 4110746363293123392
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_5
+      name: gunung bg_8
       rect:
         serializedVersion: 2
-        x: 1341
-        y: 2133
-        width: 1233
-        height: 777
+        x: 3137
+        y: 3071
+        width: 819
+        height: 462
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -286,20 +356,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a09bf73bb4623d7b0800000000000000
-      internalID: -5200771038106896118
+      spriteID: db38ca799507f8e70800000000000000
+      internalID: 9119631300547609533
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_6
+      name: gunung bg_9
       rect:
         serializedVersion: 2
-        x: 2625
-        y: 2260
-        width: 1119
-        height: 777
+        x: 96
+        y: 2360
+        width: 3828
+        height: 496
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -308,20 +378,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1f369534129254440800000000000000
-      internalID: 4919383390812726257
+      spriteID: 523bc5e26ab7ddc90800000000000000
+      internalID: -7143417480267123931
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_12
+      name: gunung bg_11
       rect:
         serializedVersion: 2
-        x: 45
-        y: 2161
-        width: 1259
-        height: 605
+        x: 17
+        y: 1828
+        width: 1219
+        height: 460
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -330,20 +400,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0e21b264517721240800000000000000
-      internalID: 4760998689339282144
+      spriteID: 9eeaaa2d556075d20800000000000000
+      internalID: 3267087020356972265
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_14
+      name: gunung bg_12
       rect:
         serializedVersion: 2
-        x: 2263
-        y: 1700
-        width: 339
-        height: 231
+        x: 1318
+        y: 1828
+        width: 1533
+        height: 406
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -352,20 +422,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 80095d0cb74bd7120800000000000000
-      internalID: 2413283418949652488
+      spriteID: 9323b026594bfaed0800000000000000
+      internalID: -2400501522677157319
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_15
+      name: gunung bg_13
       rect:
         serializedVersion: 2
-        x: 2693
-        y: 1687
-        width: 373
-        height: 257
+        x: 2894
+        y: 1848
+        width: 1144
+        height: 456
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -374,20 +444,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bee907c9cfd20ee30800000000000000
-      internalID: 4530671788114353899
+      spriteID: e37cb6dedf8410e70800000000000000
+      internalID: 9079618579202819902
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_16
+      name: gunung bg_14
       rect:
         serializedVersion: 2
-        x: 51
-        y: 1070
-        width: 881
-        height: 780
+        x: 25
+        y: 1003
+        width: 4012
+        height: 530
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -396,20 +466,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 50c1c6d18a11e47e0800000000000000
-      internalID: -1779465389018964987
+      spriteID: 1d458a5f2fb3fd3f0800000000000000
+      internalID: -873913887997012783
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_17
+      name: gunung bg_15
       rect:
         serializedVersion: 2
-        x: 962
-        y: 1685
-        width: 477
-        height: 193
+        x: 75
+        y: 570
+        width: 953
+        height: 478
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -418,20 +488,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b3a5eb008f9565780800000000000000
-      internalID: -8694663108892927429
+      spriteID: fa0a717b2f79eb9f0800000000000000
+      internalID: -450755843980812113
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_18
+      name: gunung bg_16
       rect:
         serializedVersion: 2
-        x: 1546
-        y: 1680
-        width: 282
-        height: 193
+        x: 1124
+        y: 548
+        width: 292
+        height: 467
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -440,20 +510,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b102eb077e0bd6380800000000000000
-      internalID: -8976323974204088293
+      spriteID: 037e818c8d18d7280800000000000000
+      internalID: -9043929708620093648
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_19
+      name: gunung bg_17
       rect:
         serializedVersion: 2
-        x: 1922
-        y: 1695
-        width: 300
-        height: 146
+        x: 1573
+        y: 543
+        width: 446
+        height: 221
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -462,174 +532,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 41d486b6da559f140800000000000000
-      internalID: 4753925084985969940
+      spriteID: cedd229e099691ce0800000000000000
+      internalID: -1433998935233208852
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_20
+      name: gunung bg_18
       rect:
         serializedVersion: 2
-        x: 3212
-        y: 1671
-        width: 420
-        height: 204
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 70a3225a98bd1c7c0800000000000000
-      internalID: -4052716805429249529
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: rumput burem_22
-      rect:
-        serializedVersion: 2
-        x: 53
-        y: 78
-        width: 781
-        height: 966
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e2b5aacca95cab800800000000000000
-      internalID: 629032366620957486
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: rumput burem_23
-      rect:
-        serializedVersion: 2
-        x: 1441
-        y: 921
-        width: 1105
-        height: 567
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44fd87e32e954fbb0800000000000000
-      internalID: -4903195266054037692
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: rumput burem_24
-      rect:
-        serializedVersion: 2
-        x: 2672
-        y: 908
-        width: 1236
-        height: 588
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6e877134f0364ed10800000000000000
-      internalID: 2153955438991210726
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: rumput burem_25
-      rect:
-        serializedVersion: 2
-        x: 1166
-        y: 638
-        width: 127
-        height: 121
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 571d2f36d8048ebd0800000000000000
-      internalID: -2600757808795037323
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: rumput burem_26
-      rect:
-        serializedVersion: 2
-        x: 1626
-        y: 463
-        width: 254
-        height: 444
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 02aebe278b3d95ee0800000000000000
-      internalID: -1271752630599947744
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: rumput burem_27
-      rect:
-        serializedVersion: 2
-        x: 2084
-        y: 476
-        width: 192
-        height: 356
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ac26801020a65fb30800000000000000
-      internalID: 4320475974371664586
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: rumput burem_28
-      rect:
-        serializedVersion: 2
-        x: 2462
+        x: 2042
         y: 480
-        width: 339
-        height: 407
+        width: 403
+        height: 428
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -638,20 +554,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 275c718ed88dbf020800000000000000
-      internalID: 2376731332363928946
+      spriteID: d57cff0e7549a7dc0800000000000000
+      internalID: -3640434243617700003
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_29
+      name: gunung bg_19
       rect:
         serializedVersion: 2
-        x: 2955
-        y: 472
-        width: 244
-        height: 371
+        x: 2678
+        y: 468
+        width: 309
+        height: 368
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -660,20 +576,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 916909e0d1b808e20800000000000000
-      internalID: 3350831079678318105
+      spriteID: a836d338732f8fce0800000000000000
+      internalID: -1371079766295354486
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_30
+      name: gunung bg_20
       rect:
         serializedVersion: 2
-        x: 1018
-        y: 275
-        width: 183
-        height: 166
+        x: 3208
+        y: 425
+        width: 420
+        height: 464
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -682,20 +598,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ab5f255dff5eebd0800000000000000
-      internalID: -2599034393285665880
+      spriteID: 5d6c348d5db298b40800000000000000
+      internalID: 5442929822110303957
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_31
+      name: gunung bg_21
       rect:
         serializedVersion: 2
-        x: 1392
-        y: 317
-        width: 138
-        height: 136
+        x: 3689
+        y: 444
+        width: 355
+        height: 458
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -704,20 +620,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0e0af8c037fc7f820800000000000000
-      internalID: 2952056173803577568
+      spriteID: 5026db37f5e997840800000000000000
+      internalID: 5222379375713673733
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_32
+      name: gunung bg_22
       rect:
         serializedVersion: 2
-        x: 1711
-        y: 142
-        width: 154
-        height: 113
+        x: 50
+        y: 36
+        width: 968
+        height: 496
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -726,20 +642,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a59020e96fc5fcd00800000000000000
-      internalID: 995116256954812762
+      spriteID: f3e77d32af26ae950800000000000000
+      internalID: 6479099840408550975
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_33
+      name: gunung bg_23
       rect:
         serializedVersion: 2
-        x: 2242
-        y: 80
-        width: 186
-        height: 159
+        x: 1078
+        y: 33
+        width: 265
+        height: 418
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -748,20 +664,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c871519b00543da80800000000000000
-      internalID: -8443329006982064244
+      spriteID: 07dc4bd9106ae50b0800000000000000
+      internalID: -5737966349352383120
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_34
+      name: gunung bg_24
       rect:
         serializedVersion: 2
-        x: 2834
-        y: 137
-        width: 224
-        height: 157
+        x: 1449
+        y: 33
+        width: 319
+        height: 390
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -770,20 +686,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 148a699becd387940800000000000000
-      internalID: 5294049320060233793
+      spriteID: f75eed69ee1106970800000000000000
+      internalID: 8746010192784582015
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: rumput burem_35
+      name: gunung bg_25
       rect:
         serializedVersion: 2
-        x: 3434
-        y: 69
-        width: 172
-        height: 162
+        x: 1865
+        y: 28
+        width: 310
+        height: 387
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -792,8 +708,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a2ccb92ba06840cf0800000000000000
-      internalID: -286957095740519382
+      spriteID: 18fae07f8e5650a60800000000000000
+      internalID: 7639624394155667329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_26
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 29
+        width: 268
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f554e16a1af5950800000000000000
+      internalID: 6440043727007604525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_27
+      rect:
+        serializedVersion: 2
+        x: 2656
+        y: 25
+        width: 311
+        height: 367
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba96c9f8fa0eead50800000000000000
+      internalID: 6750579936108243371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_28
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 6
+        width: 190
+        height: 388
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3509cc599dcf0d3e0800000000000000
+      internalID: -2030845420492779437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_29
+      rect:
+        serializedVersion: 2
+        x: 3561
+        y: 5
+        width: 256
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1041b5e731f525eb0800000000000000
+      internalID: -4732615721084054527
       vertices: []
       indices: 
       edges: []
@@ -802,7 +806,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 4cdb03d1c2747c44db635b5ac378de4e
+    spriteID: da0dc5bd9785ffa4ab927af7922bcf18
     internalID: 0
     vertices: []
     indices: 
@@ -812,42 +816,36 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      rumput burem_0: -3872455598135544455
-      rumput burem_1: -6690561977764290650
-      rumput burem_10: 3153446409334460395
-      rumput burem_11: -119612523144802486
-      rumput burem_12: 4760998689339282144
-      rumput burem_13: 4103950069892282339
-      rumput burem_14: 2413283418949652488
-      rumput burem_15: 4530671788114353899
-      rumput burem_16: -1779465389018964987
-      rumput burem_17: -8694663108892927429
-      rumput burem_18: -8976323974204088293
-      rumput burem_19: 4753925084985969940
-      rumput burem_2: -1830711423141287998
-      rumput burem_20: -4052716805429249529
-      rumput burem_21: 8403993034783418238
-      rumput burem_22: 629032366620957486
-      rumput burem_23: -4903195266054037692
-      rumput burem_24: 2153955438991210726
-      rumput burem_25: -2600757808795037323
-      rumput burem_26: -1271752630599947744
-      rumput burem_27: 4320475974371664586
-      rumput burem_28: 2376731332363928946
-      rumput burem_29: 3350831079678318105
-      rumput burem_3: 8788159909486781438
-      rumput burem_30: -2599034393285665880
-      rumput burem_31: 2952056173803577568
-      rumput burem_32: 995116256954812762
-      rumput burem_33: -8443329006982064244
-      rumput burem_34: 5294049320060233793
-      rumput burem_35: -286957095740519382
-      rumput burem_4: -4167621381544258013
-      rumput burem_5: -5200771038106896118
-      rumput burem_6: 4919383390812726257
-      rumput burem_7: 7283075745612916060
-      rumput burem_8: 3277788687618448504
-      rumput burem_9: -7670720474967634703
+      gunung bg_0: -8866671790238039699
+      gunung bg_1: -3601583371706164627
+      gunung bg_10: 4928955567608240718
+      gunung bg_11: 3267087020356972265
+      gunung bg_12: -2400501522677157319
+      gunung bg_13: 9079618579202819902
+      gunung bg_14: -873913887997012783
+      gunung bg_15: -450755843980812113
+      gunung bg_16: -9043929708620093648
+      gunung bg_17: -1433998935233208852
+      gunung bg_18: -3640434243617700003
+      gunung bg_19: -1371079766295354486
+      gunung bg_2: 2729390364976622446
+      gunung bg_20: 5442929822110303957
+      gunung bg_21: 5222379375713673733
+      gunung bg_22: 6479099840408550975
+      gunung bg_23: -5737966349352383120
+      gunung bg_24: 8746010192784582015
+      gunung bg_25: 7639624394155667329
+      gunung bg_26: 6440043727007604525
+      gunung bg_27: 6750579936108243371
+      gunung bg_28: -2030845420492779437
+      gunung bg_29: -4732615721084054527
+      gunung bg_3: -7988855852299539937
+      gunung bg_4: 3549748206341929963
+      gunung bg_5: -5683675973362344770
+      gunung bg_6: 7148045674926305937
+      gunung bg_7: 4110746363293123392
+      gunung bg_8: 9119631300547609533
+      gunung bg_9: -7143417480267123931
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

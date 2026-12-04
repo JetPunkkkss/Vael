@@ -1,0 +1,531 @@
+fileFormatVersion: 2
+guid: 310688c3959f4fc4c8d1b60d9966766d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8276219206900901029
+    second: awan (1)_0
+  - first:
+      213: 6931449426331469105
+    second: awan (1)_1
+  - first:
+      213: 3167109101270787132
+    second: awan (1)_2
+  - first:
+      213: 832896069423754269
+    second: awan (1)_3
+  - first:
+      213: 1546249512812610655
+    second: awan (1)_4
+  - first:
+      213: 753284710544231442
+    second: awan (1)_5
+  - first:
+      213: -7338277780884973764
+    second: awan (1)_6
+  - first:
+      213: -2322843254216858982
+    second: awan (1)_7
+  - first:
+      213: 3104363834275883464
+    second: awan (1)_8
+  - first:
+      213: -7669078258254358720
+    second: awan (1)_9
+  - first:
+      213: 3541412109353393327
+    second: awan (1)_10
+  - first:
+      213: -1670413858116047948
+    second: awan (1)_11
+  - first:
+      213: 7915221527097540936
+    second: awan (1)_12
+  - first:
+      213: -8853830857889975223
+    second: awan (1)_13
+  - first:
+      213: -5760691118717212619
+    second: awan (1)_14
+  - first:
+      213: -5685049702235537068
+    second: awan (1)_15
+  - first:
+      213: 4168353767730710271
+    second: awan (1)_16
+  - first:
+      213: -286839022146053729
+    second: awan (1)_17
+  - first:
+      213: -6869277250780606569
+    second: awan (1)_18
+  - first:
+      213: -4815762301563818081
+    second: awan (1)_19
+  - first:
+      213: 9011641033255687932
+    second: awan (1)_20
+  - first:
+      213: -4771347783109283390
+    second: awan (1)_21
+  - first:
+      213: -6909543376259073755
+    second: awan (1)_22
+  - first:
+      213: -2584382001494214963
+    second: awan (1)_23
+  - first:
+      213: 8056674191872998873
+    second: awan (1)_24
+  - first:
+      213: 3946607837965580640
+    second: awan (1)_25
+  - first:
+      213: -2650813628223661222
+    second: awan (1)_26
+  - first:
+      213: 6384556392894798237
+    second: awan (1)_27
+  - first:
+      213: 9185505665280188379
+    second: awan (1)_28
+  - first:
+      213: 4866848517947110768
+    second: awan (1)_29
+  - first:
+      213: -2121811085594766809
+    second: awan (1)_30
+  - first:
+      213: -7441188992135946426
+    second: awan (1)_31
+  - first:
+      213: -8637719747630755809
+    second: awan (1)_32
+  - first:
+      213: 9182926240857773087
+    second: awan (1)_33
+  - first:
+      213: -4771690423807484169
+    second: awan (1)_34
+  - first:
+      213: 139944087395251360
+    second: awan (1)_35
+  - first:
+      213: 1894996098069993366
+    second: awan (1)_36
+  - first:
+      213: 3237220736688078325
+    second: awan (1)_37
+  - first:
+      213: 7288070548920179115
+    second: awan (1)_38
+  - first:
+      213: 934981639274552319
+    second: awan (1)_39
+  - first:
+      213: -3815355266875665673
+    second: awan (1)_40
+  - first:
+      213: 4021016012486604243
+    second: awan (1)_41
+  - first:
+      213: 3537692318240221873
+    second: awan (1)_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: awan (1)_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 3370
+        width: 798
+        height: 648
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4e796f4890bd270800000000000000
+      internalID: 8276219206900901029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1627
+        width: 2650
+        height: 918
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13582136784713060800000000000000
+      internalID: 6931449426331469105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_2
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 3300
+        width: 1906
+        height: 791
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34e62292f4d3fb20800000000000000
+      internalID: 3167109101270787132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_3
+      rect:
+        serializedVersion: 2
+        x: 2992
+        y: 3387
+        width: 989
+        height: 657
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c62d0ff8a0f8b00800000000000000
+      internalID: 832896069423754269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_4
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 699
+        width: 1846
+        height: 905
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5401515db1657510800000000000000
+      internalID: 1546249512812610655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_6
+      rect:
+        serializedVersion: 2
+        x: 2418
+        y: 2502
+        width: 1117
+        height: 814
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c379537fc33392a90800000000000000
+      internalID: -7338277780884973764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_24
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 2555
+        width: 1109
+        height: 731
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddb5adcd7e0fcf60800000000000000
+      internalID: 8056674191872998873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_26
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 2575
+        width: 897
+        height: 659
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bd6fbbc0b663bd0800000000000000
+      internalID: -2650813628223661222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_39
+      rect:
+        serializedVersion: 2
+        x: 2785
+        y: 1518
+        width: 1129
+        height: 1030
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbd870e8d8b9fc00800000000000000
+      internalID: 934981639274552319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_40
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 816
+        width: 2106
+        height: 462
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2d5f179922d0bc0800000000000000
+      internalID: -3815355266875665673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: awan (1)_42
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 0
+        width: 3999
+        height: 673
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba26518b68681130800000000000000
+      internalID: 3537692318240221873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2cfd845728280b8468b82930b7054ee5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      awan (1)_0: 8276219206900901029
+      awan (1)_1: 6931449426331469105
+      awan (1)_10: 3541412109353393327
+      awan (1)_11: -1670413858116047948
+      awan (1)_12: 7915221527097540936
+      awan (1)_13: -8853830857889975223
+      awan (1)_14: -5760691118717212619
+      awan (1)_15: -5685049702235537068
+      awan (1)_16: 4168353767730710271
+      awan (1)_17: -286839022146053729
+      awan (1)_18: -6869277250780606569
+      awan (1)_19: -4815762301563818081
+      awan (1)_2: 3167109101270787132
+      awan (1)_20: 9011641033255687932
+      awan (1)_21: -4771347783109283390
+      awan (1)_22: -6909543376259073755
+      awan (1)_23: -2584382001494214963
+      awan (1)_24: 8056674191872998873
+      awan (1)_25: 3946607837965580640
+      awan (1)_26: -2650813628223661222
+      awan (1)_27: 6384556392894798237
+      awan (1)_28: 9185505665280188379
+      awan (1)_29: 4866848517947110768
+      awan (1)_3: 832896069423754269
+      awan (1)_30: -2121811085594766809
+      awan (1)_31: -7441188992135946426
+      awan (1)_32: -8637719747630755809
+      awan (1)_33: 9182926240857773087
+      awan (1)_34: -4771690423807484169
+      awan (1)_35: 139944087395251360
+      awan (1)_36: 1894996098069993366
+      awan (1)_37: 3237220736688078325
+      awan (1)_38: 7288070548920179115
+      awan (1)_39: 934981639274552319
+      awan (1)_4: 1546249512812610655
+      awan (1)_40: -3815355266875665673
+      awan (1)_41: 4021016012486604243
+      awan (1)_42: 3537692318240221873
+      awan (1)_5: 753284710544231442
+      awan (1)_6: -7338277780884973764
+      awan (1)_7: -2322843254216858982
+      awan (1)_8: 3104363834275883464
+      awan (1)_9: -7669078258254358720
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

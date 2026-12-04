@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1a92c484448314448a1e87468cb96fd6
+guid: 1824435d81f960147b761ba015958262
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3243814727509159728
-    second: Warna bg_0
+      213: -7137977644022468153
+    second: langit_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Warna bg_0
+      name: langit_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1920
-        height: 1080
+        width: 7680
+        height: 1580
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 03f2d56ee48540d20800000000000000
-      internalID: 3243814727509159728
+      spriteID: 7c17c51c62fc0fc90800000000000000
+      internalID: -7137977644022468153
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Warna bg_0: 3243814727509159728
+      langit_0: -7137977644022468153
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

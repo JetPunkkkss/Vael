@@ -1,0 +1,3099 @@
+fileFormatVersion: 2
+guid: ebad089e025188a488a0e7be0c623b20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2031361212844319955
+    second: rumput_0
+  - first:
+      213: 1020720437858765616
+    second: rumput_1
+  - first:
+      213: -2907490331948886947
+    second: rumput_2
+  - first:
+      213: 9157543013743408275
+    second: rumput_3
+  - first:
+      213: 5305001403273502694
+    second: rumput_4
+  - first:
+      213: 6947898062480456372
+    second: rumput_5
+  - first:
+      213: -8661975097889226807
+    second: rumput_6
+  - first:
+      213: -2600716385304282675
+    second: rumput_7
+  - first:
+      213: 3909038136346030581
+    second: rumput_8
+  - first:
+      213: -4866899682078670939
+    second: rumput_9
+  - first:
+      213: 5781671351993484007
+    second: rumput_10
+  - first:
+      213: 6882214877295498955
+    second: rumput_11
+  - first:
+      213: -2508952527129793067
+    second: rumput_12
+  - first:
+      213: 9108795571330713772
+    second: rumput_13
+  - first:
+      213: -321371112825931519
+    second: rumput_14
+  - first:
+      213: 7440481327102531074
+    second: rumput_15
+  - first:
+      213: 8110062309306065846
+    second: rumput_16
+  - first:
+      213: 3975254650673842067
+    second: rumput_17
+  - first:
+      213: 4415466485400756072
+    second: rumput_18
+  - first:
+      213: 1256678738019190982
+    second: rumput_19
+  - first:
+      213: 7314610322664346822
+    second: rumput_20
+  - first:
+      213: 463851013311952226
+    second: rumput_21
+  - first:
+      213: -9113858499384318176
+    second: rumput_22
+  - first:
+      213: -8716995958161878368
+    second: rumput_23
+  - first:
+      213: 3926031853491825820
+    second: rumput_24
+  - first:
+      213: -2646520945887615019
+    second: rumput_25
+  - first:
+      213: 3546097488112923111
+    second: rumput_26
+  - first:
+      213: -330918853137168385
+    second: rumput_27
+  - first:
+      213: 6402064965318679752
+    second: rumput_28
+  - first:
+      213: 984882035599436962
+    second: rumput_29
+  - first:
+      213: -1300192633983988817
+    second: rumput_30
+  - first:
+      213: -5216389002506058396
+    second: rumput_31
+  - first:
+      213: -4159750811564672246
+    second: rumput_32
+  - first:
+      213: 3486412045794936858
+    second: rumput_33
+  - first:
+      213: -7939503615203961022
+    second: rumput_34
+  - first:
+      213: -3548085600139981374
+    second: rumput_35
+  - first:
+      213: -7019403899182928936
+    second: rumput_36
+  - first:
+      213: 5135360007756864225
+    second: rumput_37
+  - first:
+      213: 4966237964462431288
+    second: rumput_38
+  - first:
+      213: -5246001715019222173
+    second: rumput_39
+  - first:
+      213: 7896870222422290720
+    second: rumput_40
+  - first:
+      213: 2366859866068172831
+    second: rumput_41
+  - first:
+      213: -2071368505095132633
+    second: rumput_42
+  - first:
+      213: -2391739563520146131
+    second: rumput_43
+  - first:
+      213: 8014014637011963246
+    second: rumput_44
+  - first:
+      213: 8240209997051350651
+    second: rumput_45
+  - first:
+      213: 4166965125460319661
+    second: rumput_46
+  - first:
+      213: 8037691000488958260
+    second: rumput_47
+  - first:
+      213: 516203742796271227
+    second: rumput_48
+  - first:
+      213: 3222268196660304870
+    second: rumput_49
+  - first:
+      213: 2510250481896134088
+    second: rumput_50
+  - first:
+      213: 2845750178856981580
+    second: rumput_51
+  - first:
+      213: -1828706636572543353
+    second: rumput_52
+  - first:
+      213: -8799285967838172963
+    second: rumput_53
+  - first:
+      213: 8441734377352573977
+    second: rumput_54
+  - first:
+      213: -1907351675851027148
+    second: rumput_55
+  - first:
+      213: -2287392218909057501
+    second: rumput_56
+  - first:
+      213: -812722816283017866
+    second: rumput_57
+  - first:
+      213: 9095682732845346227
+    second: rumput_58
+  - first:
+      213: 6412777354964366867
+    second: rumput_59
+  - first:
+      213: 6387211835893029842
+    second: rumput_60
+  - first:
+      213: 4037435113213028393
+    second: rumput_61
+  - first:
+      213: -5040180165313526273
+    second: rumput_62
+  - first:
+      213: -2390682031045711971
+    second: rumput_63
+  - first:
+      213: 1038187366655927713
+    second: rumput_64
+  - first:
+      213: 5764136567645329001
+    second: rumput_65
+  - first:
+      213: -1833668882736046309
+    second: rumput_66
+  - first:
+      213: 8239211393937785515
+    second: rumput_67
+  - first:
+      213: 1643657305667533174
+    second: rumput_68
+  - first:
+      213: 3933159255812042876
+    second: rumput_69
+  - first:
+      213: -9219531490379757826
+    second: rumput_70
+  - first:
+      213: -4865390876393807305
+    second: rumput_71
+  - first:
+      213: 6730212362241949739
+    second: rumput_72
+  - first:
+      213: -6159715574212818061
+    second: rumput_73
+  - first:
+      213: 5552273430557996915
+    second: rumput_74
+  - first:
+      213: -1030974423352022349
+    second: rumput_75
+  - first:
+      213: -3870183725605606776
+    second: rumput_76
+  - first:
+      213: 5055706906418334732
+    second: rumput_77
+  - first:
+      213: -3586906666199051813
+    second: rumput_78
+  - first:
+      213: 2230043836349524650
+    second: rumput_79
+  - first:
+      213: 8870337700775231238
+    second: rumput_80
+  - first:
+      213: -2945320593623974488
+    second: rumput_81
+  - first:
+      213: -6519899716112210543
+    second: rumput_82
+  - first:
+      213: -6826374708382821504
+    second: rumput_83
+  - first:
+      213: -8390341377570233986
+    second: rumput_84
+  - first:
+      213: -5258082462974225956
+    second: rumput_85
+  - first:
+      213: 4011695142075746972
+    second: rumput_86
+  - first:
+      213: 2737077920989688407
+    second: rumput_87
+  - first:
+      213: -8451313745321152373
+    second: rumput_88
+  - first:
+      213: -6255870228859535279
+    second: rumput_89
+  - first:
+      213: 9055955815875790907
+    second: rumput_90
+  - first:
+      213: 1925998003566772564
+    second: rumput_91
+  - first:
+      213: 6043572085715570224
+    second: rumput_92
+  - first:
+      213: 8828116567017709847
+    second: rumput_93
+  - first:
+      213: -1511388996117721180
+    second: rumput_94
+  - first:
+      213: -8249460169742479423
+    second: rumput_95
+  - first:
+      213: 3252974564290732088
+    second: rumput_96
+  - first:
+      213: -6852932571460390364
+    second: rumput_97
+  - first:
+      213: 4291240380517909929
+    second: rumput_98
+  - first:
+      213: 5674681936029871999
+    second: rumput_99
+  - first:
+      213: 1303909432493076834
+    second: rumput_100
+  - first:
+      213: -3837323017604054237
+    second: rumput_101
+  - first:
+      213: -2221695496348371329
+    second: rumput_102
+  - first:
+      213: -3456338950428148729
+    second: rumput_103
+  - first:
+      213: 2887294204882974335
+    second: rumput_104
+  - first:
+      213: 3214409301616175193
+    second: rumput_105
+  - first:
+      213: 4722531404837598900
+    second: rumput_106
+  - first:
+      213: 5178039624328344193
+    second: rumput_107
+  - first:
+      213: 7378075364737196613
+    second: rumput_108
+  - first:
+      213: 8821891018433517424
+    second: rumput_109
+  - first:
+      213: 6852370728305100554
+    second: rumput_110
+  - first:
+      213: -5947124426656972071
+    second: rumput_111
+  - first:
+      213: 9011562393234632755
+    second: rumput_112
+  - first:
+      213: -3148568893220561729
+    second: rumput_113
+  - first:
+      213: -7765482075813525386
+    second: rumput_114
+  - first:
+      213: 2060001710688658098
+    second: rumput_115
+  - first:
+      213: -8984396289827809395
+    second: rumput_116
+  - first:
+      213: -1964409379126001886
+    second: rumput_117
+  - first:
+      213: -7736078497763377888
+    second: rumput_118
+  - first:
+      213: 5431328777574409386
+    second: rumput_119
+  - first:
+      213: 1740885251737274339
+    second: rumput_120
+  - first:
+      213: -417753418116230055
+    second: rumput_121
+  - first:
+      213: -1365725962012973177
+    second: rumput_122
+  - first:
+      213: -592428422213117141
+    second: rumput_123
+  - first:
+      213: 2577658708397206464
+    second: rumput_124
+  - first:
+      213: -6382225834594328567
+    second: rumput_125
+  - first:
+      213: 7515518651454737180
+    second: rumput_126
+  - first:
+      213: -8423381800034307581
+    second: rumput_127
+  - first:
+      213: -8548477223731680715
+    second: rumput_128
+  - first:
+      213: 2784047705439903241
+    second: rumput_129
+  - first:
+      213: 5715187043405590845
+    second: rumput_130
+  - first:
+      213: -5853083237940049398
+    second: rumput_131
+  - first:
+      213: 2757977271203882426
+    second: rumput_132
+  - first:
+      213: 5610271975842840379
+    second: rumput_133
+  - first:
+      213: -1717559694964176322
+    second: rumput_134
+  - first:
+      213: -5704904664883186858
+    second: rumput_135
+  - first:
+      213: -6757664993092201531
+    second: rumput_136
+  - first:
+      213: -8597942340620574972
+    second: rumput_137
+  - first:
+      213: 6349250179355193862
+    second: rumput_138
+  - first:
+      213: 9180509213141465399
+    second: rumput_139
+  - first:
+      213: -3936375321321544709
+    second: rumput_140
+  - first:
+      213: 6184975550690252023
+    second: rumput_141
+  - first:
+      213: 569560021225436652
+    second: rumput_142
+  - first:
+      213: 2918331086338109955
+    second: rumput_143
+  - first:
+      213: -5897867579966710234
+    second: rumput_144
+  - first:
+      213: -3412661965136092266
+    second: rumput_145
+  - first:
+      213: 1875000417700644399
+    second: rumput_146
+  - first:
+      213: -6815426662592515873
+    second: rumput_147
+  - first:
+      213: 7915032588821383035
+    second: rumput_148
+  - first:
+      213: -6690490611445887038
+    second: rumput_149
+  - first:
+      213: -8613134197635892687
+    second: rumput_150
+  - first:
+      213: 7527367309109229746
+    second: rumput_151
+  - first:
+      213: 6441827762905965106
+    second: rumput_152
+  - first:
+      213: -1990533640295083116
+    second: rumput_153
+  - first:
+      213: 6902688209397971529
+    second: rumput_154
+  - first:
+      213: 3677012936804805872
+    second: rumput_155
+  - first:
+      213: 4624150212233811328
+    second: rumput_156
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rumput_0
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 3531
+        width: 577
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4a71ea248d03c10800000000000000
+      internalID: 2031361212844319955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_1
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 3553
+        width: 505
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b8d8984d35a2e00800000000000000
+      internalID: 1020720437858765616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_2
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 3581
+        width: 507
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54dd4892f486a7d0800000000000000
+      internalID: -2907490331948886947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_3
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 2203
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394398d2ad0261f70800000000000000
+      internalID: 9157543013743408275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_4
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 3524
+        width: 600
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efd01f4ba62f9940800000000000000
+      internalID: 5305001403273502694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_5
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 3540
+        width: 527
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bab5cde974eb6060800000000000000
+      internalID: 6947898062480456372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_6
+      rect:
+        serializedVersion: 2
+        x: 3324
+        y: 3573
+        width: 531
+        height: 391
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf7805aa8b7ac780800000000000000
+      internalID: -8661975097889226807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_7
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 2181
+        width: 93
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9766c0a3668ebd0800000000000000
+      internalID: -2600716385304282675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_8
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 2205
+        width: 98
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f13c5a5971bf3630800000000000000
+      internalID: 3909038136346030581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_9
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 3198
+        width: 523
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af3d3c668c457cb0800000000000000
+      internalID: -4866899682078670939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_10
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 2171
+        width: 91
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2cf97467f9c3050800000000000000
+      internalID: 5781671351993484007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_11
+      rect:
+        serializedVersion: 2
+        x: 3146
+        y: 197
+        width: 103
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc65b15a7f9828f50800000000000000
+      internalID: 6882214877295498955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_12
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 3127
+        width: 559
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd2c1638f86e2dd0800000000000000
+      internalID: -2508952527129793067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_13
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 3184
+        width: 509
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca881d8cf41f86e70800000000000000
+      internalID: 9108795571330713772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_14
+      rect:
+        serializedVersion: 2
+        x: 3419
+        y: 217
+        width: 117
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10930f2fca24a8bf0800000000000000
+      internalID: -321371112825931519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_15
+      rect:
+        serializedVersion: 2
+        x: 2685
+        y: 3122
+        width: 577
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2069fdb7856e14760800000000000000
+      internalID: 7440481327102531074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_16
+      rect:
+        serializedVersion: 2
+        x: 3692
+        y: 193
+        width: 94
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3e87c83babc8070800000000000000
+      internalID: 8110062309306065846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_19
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 3134
+        width: 587
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c88b6077ae907110800000000000000
+      internalID: 1256678738019190982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_21
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3143
+        width: 571
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265f92df90eef6600800000000000000
+      internalID: 463851013311952226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_23
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 2932
+        width: 145
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2de355c52070780800000000000000
+      internalID: -8716995958161878368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_24
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 2926
+        width: 161
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9caf347b211c7630800000000000000
+      internalID: 3926031853491825820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_26
+      rect:
+        serializedVersion: 2
+        x: 3112
+        y: 2920
+        width: 163
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e130ed90e4463130800000000000000
+      internalID: 3546097488112923111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_27
+      rect:
+        serializedVersion: 2
+        x: 3311
+        y: 2914
+        width: 179
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7874d6e07586bf0800000000000000
+      internalID: -330918853137168385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_28
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2641
+        width: 393
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc1bc69a24b8d850800000000000000
+      internalID: 6402064965318679752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_29
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 2923
+        width: 211
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac61954ef00bad00800000000000000
+      internalID: 984882035599436962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_30
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 2921
+        width: 121
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab0ec720b9c4fde0800000000000000
+      internalID: -1300192633983988817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_31
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 2930
+        width: 130
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4654f5ff6d9ab97b0800000000000000
+      internalID: -5216389002506058396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_32
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 2919
+        width: 184
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b7b8a1da89546c0800000000000000
+      internalID: -4159750811564672246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_33
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 2628
+        width: 414
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18004aa849326030800000000000000
+      internalID: 3486412045794936858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_34
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 2914
+        width: 227
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24796daf68731d190800000000000000
+      internalID: -7939503615203961022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_35
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 2911
+        width: 137
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd4afaf1faa2cec0800000000000000
+      internalID: -3548085600139981374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_36
+      rect:
+        serializedVersion: 2
+        x: 2954
+        y: 2917
+        width: 145
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dba5361851169e90800000000000000
+      internalID: -7019403899182928936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_37
+      rect:
+        serializedVersion: 2
+        x: 3551
+        y: 2906
+        width: 201
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea581008b6744740800000000000000
+      internalID: 5135360007756864225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_40
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 2185
+        width: 349
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02137dcb0a1579d60800000000000000
+      internalID: 7896870222422290720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_41
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 2567
+        width: 503
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f104f1e0286c8d020800000000000000
+      internalID: 2366859866068172831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_42
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 2560
+        width: 562
+        height: 269
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a6fd6b1550143e0800000000000000
+      internalID: -2071368505095132633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_43
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 2169
+        width: 368
+        height: 454
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d254229f985deced0800000000000000
+      internalID: -2391739563520146131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_44
+      rect:
+        serializedVersion: 2
+        x: 2731
+        y: 2584
+        width: 517
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d01ef2adf773f60800000000000000
+      internalID: 8014014637011963246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_45
+      rect:
+        serializedVersion: 2
+        x: 3302
+        y: 2582
+        width: 577
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e4ed4755b1b5270800000000000000
+      internalID: 8240209997051350651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_46
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2443
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadd08e34b804d930800000000000000
+      internalID: 4166965125460319661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_47
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 2363
+        width: 109
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4399f72216d9b8f60800000000000000
+      internalID: 8037691000488958260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_48
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 2369
+        width: 79
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e4911b19ce92700800000000000000
+      internalID: 516203742796271227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_49
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 2371
+        width: 149
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebd9f04adbc7bc20800000000000000
+      internalID: 3222268196660304870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_50
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 2367
+        width: 104
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c51cae638336d220800000000000000
+      internalID: 2510250481896134088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_51
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 2428
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c445642d5b22e7720800000000000000
+      internalID: 2845750178856981580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_52
+      rect:
+        serializedVersion: 2
+        x: 2817
+        y: 2347
+        width: 123
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786b1b0c0012f96e0800000000000000
+      internalID: -1828706636572543353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_53
+      rect:
+        serializedVersion: 2
+        x: 3029
+        y: 2353
+        width: 96
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd82de96808a2e580800000000000000
+      internalID: -8799285967838172963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_54
+      rect:
+        serializedVersion: 2
+        x: 3204
+        y: 2355
+        width: 162
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914bd42a0b0172570800000000000000
+      internalID: 8441734377352573977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_55
+      rect:
+        serializedVersion: 2
+        x: 3432
+        y: 2351
+        width: 119
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d4723a1c9b785e0800000000000000
+      internalID: -1907351675851027148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_56
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 2276
+        width: 71
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32edee165ec8140e0800000000000000
+      internalID: -2287392218909057501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_57
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 2297
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d789297e0a8b4f0800000000000000
+      internalID: -812722816283017866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_58
+      rect:
+        serializedVersion: 2
+        x: 2534
+        y: 2260
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bda6e8214b5a3e70800000000000000
+      internalID: 9095682732845346227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_59
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 2279
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316f15a2703cef850800000000000000
+      internalID: 6412777354964366867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_62
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 2196
+        width: 110
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5848af7dead0ab0800000000000000
+      internalID: -5040180165313526273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_68
+      rect:
+        serializedVersion: 2
+        x: 2856
+        y: 2198
+        width: 78
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679f9cc6c917fc610800000000000000
+      internalID: 1643657305667533174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_69
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 2170
+        width: 92
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7077bf1183659630800000000000000
+      internalID: 3933159255812042876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_70
+      rect:
+        serializedVersion: 2
+        x: 3654
+        y: 2165
+        width: 86
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef60368e4f4ad0080800000000000000
+      internalID: -9219531490379757826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_77
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1557
+        width: 602
+        height: 449
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ccd8525aa792640800000000000000
+      internalID: 5055706906418334732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_78
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1582
+        width: 527
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd199be246fb83ec0800000000000000
+      internalID: -3586906666199051813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_79
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1623
+        width: 531
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaaa92bcd05b2fe10800000000000000
+      internalID: 2230043836349524650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_80
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 1551
+        width: 577
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f767c4425c91b70800000000000000
+      internalID: 8870337700775231238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_81
+      rect:
+        serializedVersion: 2
+        x: 2805
+        y: 1573
+        width: 505
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad766b668e1027d0800000000000000
+      internalID: -2945320593623974488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_82
+      rect:
+        serializedVersion: 2
+        x: 3385
+        y: 1601
+        width: 507
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19526f980c9a485a0800000000000000
+      internalID: -6519899716112210543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_85
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1227
+        width: 526
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1d5b2cbd98707b0800000000000000
+      internalID: -5258082462974225956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_90
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1156
+        width: 577
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38c8e285d73dad70800000000000000
+      internalID: 9055955815875790907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_93
+      rect:
+        serializedVersion: 2
+        x: 2746
+        y: 1147
+        width: 559
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711e4dc8e35c38a70800000000000000
+      internalID: 8828116567017709847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_94
+      rect:
+        serializedVersion: 2
+        x: 3336
+        y: 1204
+        width: 509
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af08f837b7760be0800000000000000
+      internalID: -1511388996117721180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_95
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1161
+        width: 591
+        height: 292
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf04c1eea7048d80800000000000000
+      internalID: -8249460169742479423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_101
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1163
+        width: 571
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323c747eb071fbac0800000000000000
+      internalID: -3837323017604054237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_103
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 959
+        width: 160
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c326c790e9800d0800000000000000
+      internalID: -3456338950428148729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_104
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 955
+        width: 176
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76f71428cab11820800000000000000
+      internalID: 2887294204882974335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_105
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 953
+        width: 198
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9582b89aa30eb9c20800000000000000
+      internalID: 3214409301616175193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_107
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 952
+        width: 145
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182fcf89a971cd740800000000000000
+      internalID: 5178039624328344193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_108
+      rect:
+        serializedVersion: 2
+        x: 3369
+        y: 946
+        width: 161
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542a8391470346660800000000000000
+      internalID: 7378075364737196613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_109
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 647
+        width: 413
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07750f01427ad6a70800000000000000
+      internalID: 8821891018433517424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_110
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 942
+        width: 225
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0709e93fd2881f50800000000000000
+      internalID: 6852370728305100554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_111
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 943
+        width: 133
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2001ad7d1977da0800000000000000
+      internalID: -5947124426656972071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_112
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 953
+        width: 142
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330f40850408f0d70800000000000000
+      internalID: 9011562393234632755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_113
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 661
+        width: 393
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc5eb006490e44d0800000000000000
+      internalID: -3148568893220561729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_114
+      rect:
+        serializedVersion: 2
+        x: 2572
+        y: 943
+        width: 211
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678c87102377b3490800000000000000
+      internalID: -7765482075813525386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_115
+      rect:
+        serializedVersion: 2
+        x: 2842
+        y: 941
+        width: 121
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b26b4a34a8969c10800000000000000
+      internalID: 2060001710688658098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_116
+      rect:
+        serializedVersion: 2
+        x: 3014
+        y: 950
+        width: 130
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87d97ffc23015380800000000000000
+      internalID: -8984396289827809395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_117
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 939
+        width: 184
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fbfbbd3140db4e0800000000000000
+      internalID: -1964409379126001886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_120
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 182
+        width: 365
+        height: 455
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e74480b9edd82810800000000000000
+      internalID: 1740885251737274339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_121
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 593
+        width: 520
+        height: 263
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9541a75ca77d33af0800000000000000
+      internalID: -417753418116230055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_122
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 590
+        width: 580
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78720b53977fb0de0800000000000000
+      internalID: -1365725962012973177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_123
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 205
+        width: 349
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b54232d7547c7f0800000000000000
+      internalID: -592428422213117141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_124
+      rect:
+        serializedVersion: 2
+        x: 2791
+        y: 587
+        width: 503
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb253230fea5c320800000000000000
+      internalID: 2577658708397206464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_125
+      rect:
+        serializedVersion: 2
+        x: 3357
+        y: 580
+        width: 562
+        height: 269
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9002facfa67cd67a0800000000000000
+      internalID: -6382225834594328567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_126
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 451
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b48c2056c7c4860800000000000000
+      internalID: 7515518651454737180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_127
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 373
+        width: 122
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302f671c1e22a1b80800000000000000
+      internalID: -8423381800034307581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_128
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 382
+        width: 92
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53aa4fcb145bd5980800000000000000
+      internalID: -8548477223731680715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_129
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 388
+        width: 161
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e9c7833ace2a620800000000000000
+      internalID: 2784047705439903241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_130
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 388
+        width: 116
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31fa1be55c605f40800000000000000
+      internalID: 5715187043405590845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_131
+      rect:
+        serializedVersion: 2
+        x: 2667
+        y: 463
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a4ac95ecba5cea0800000000000000
+      internalID: -5853083237940049398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_132
+      rect:
+        serializedVersion: 2
+        x: 2878
+        y: 383
+        width: 109
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab565bc37bd464620800000000000000
+      internalID: 2757977271203882426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_133
+      rect:
+        serializedVersion: 2
+        x: 3089
+        y: 389
+        width: 79
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ff07533a0bbdd40800000000000000
+      internalID: 5610271975842840379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_134
+      rect:
+        serializedVersion: 2
+        x: 3260
+        y: 391
+        width: 149
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ac125be800a28e0800000000000000
+      internalID: -1717559694964176322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_135
+      rect:
+        serializedVersion: 2
+        x: 3488
+        y: 387
+        width: 104
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6533b24ee6b14d0b0800000000000000
+      internalID: -5704904664883186858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_136
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 280
+        width: 87
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c395af0e73f732a0800000000000000
+      internalID: -6757664993092201531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_137
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 302
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f150cbef8fda880800000000000000
+      internalID: -8597942340620574972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_138
+      rect:
+        serializedVersion: 2
+        x: 2601
+        y: 296
+        width: 71
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6023d8af5611d1850800000000000000
+      internalID: 6349250179355193862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_139
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 317
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7397f7a2d78b76f70800000000000000
+      internalID: 9180509213141465399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_140
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 229
+        width: 107
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3e306408f2f59c0800000000000000
+      internalID: -3936375321321544709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_141
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 202
+        width: 81
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f45e537e7275d550800000000000000
+      internalID: 6184975550690252023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_144
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 223
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e9acb2fa0962ea0800000000000000
+      internalID: -5897867579966710234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rumput_145
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 198
+        width: 88
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693a395160ac3a0d0800000000000000
+      internalID: -3412661965136092266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8d1a3832934f50e42b853022d0deda43
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rumput_0: 2031361212844319955
+      rumput_1: 1020720437858765616
+      rumput_10: 5781671351993484007
+      rumput_100: 1303909432493076834
+      rumput_101: -3837323017604054237
+      rumput_102: -2221695496348371329
+      rumput_103: -3456338950428148729
+      rumput_104: 2887294204882974335
+      rumput_105: 3214409301616175193
+      rumput_106: 4722531404837598900
+      rumput_107: 5178039624328344193
+      rumput_108: 7378075364737196613
+      rumput_109: 8821891018433517424
+      rumput_11: 6882214877295498955
+      rumput_110: 6852370728305100554
+      rumput_111: -5947124426656972071
+      rumput_112: 9011562393234632755
+      rumput_113: -3148568893220561729
+      rumput_114: -7765482075813525386
+      rumput_115: 2060001710688658098
+      rumput_116: -8984396289827809395
+      rumput_117: -1964409379126001886
+      rumput_118: -7736078497763377888
+      rumput_119: 5431328777574409386
+      rumput_12: -2508952527129793067
+      rumput_120: 1740885251737274339
+      rumput_121: -417753418116230055
+      rumput_122: -1365725962012973177
+      rumput_123: -592428422213117141
+      rumput_124: 2577658708397206464
+      rumput_125: -6382225834594328567
+      rumput_126: 7515518651454737180
+      rumput_127: -8423381800034307581
+      rumput_128: -8548477223731680715
+      rumput_129: 2784047705439903241
+      rumput_13: 9108795571330713772
+      rumput_130: 5715187043405590845
+      rumput_131: -5853083237940049398
+      rumput_132: 2757977271203882426
+      rumput_133: 5610271975842840379
+      rumput_134: -1717559694964176322
+      rumput_135: -5704904664883186858
+      rumput_136: -6757664993092201531
+      rumput_137: -8597942340620574972
+      rumput_138: 6349250179355193862
+      rumput_139: 9180509213141465399
+      rumput_14: -321371112825931519
+      rumput_140: -3936375321321544709
+      rumput_141: 6184975550690252023
+      rumput_142: 569560021225436652
+      rumput_143: 2918331086338109955
+      rumput_144: -5897867579966710234
+      rumput_145: -3412661965136092266
+      rumput_146: 1875000417700644399
+      rumput_147: -6815426662592515873
+      rumput_148: 7915032588821383035
+      rumput_149: -6690490611445887038
+      rumput_15: 7440481327102531074
+      rumput_150: -8613134197635892687
+      rumput_151: 7527367309109229746
+      rumput_152: 6441827762905965106
+      rumput_153: -1990533640295083116
+      rumput_154: 6902688209397971529
+      rumput_155: 3677012936804805872
+      rumput_156: 4624150212233811328
+      rumput_16: 8110062309306065846
+      rumput_17: 3975254650673842067
+      rumput_18: 4415466485400756072
+      rumput_19: 1256678738019190982
+      rumput_2: -2907490331948886947
+      rumput_20: 7314610322664346822
+      rumput_21: 463851013311952226
+      rumput_22: -9113858499384318176
+      rumput_23: -8716995958161878368
+      rumput_24: 3926031853491825820
+      rumput_25: -2646520945887615019
+      rumput_26: 3546097488112923111
+      rumput_27: -330918853137168385
+      rumput_28: 6402064965318679752
+      rumput_29: 984882035599436962
+      rumput_3: 9157543013743408275
+      rumput_30: -1300192633983988817
+      rumput_31: -5216389002506058396
+      rumput_32: -4159750811564672246
+      rumput_33: 3486412045794936858
+      rumput_34: -7939503615203961022
+      rumput_35: -3548085600139981374
+      rumput_36: -7019403899182928936
+      rumput_37: 5135360007756864225
+      rumput_38: 4966237964462431288
+      rumput_39: -5246001715019222173
+      rumput_4: 5305001403273502694
+      rumput_40: 7896870222422290720
+      rumput_41: 2366859866068172831
+      rumput_42: -2071368505095132633
+      rumput_43: -2391739563520146131
+      rumput_44: 8014014637011963246
+      rumput_45: 8240209997051350651
+      rumput_46: 4166965125460319661
+      rumput_47: 8037691000488958260
+      rumput_48: 516203742796271227
+      rumput_49: 3222268196660304870
+      rumput_5: 6947898062480456372
+      rumput_50: 2510250481896134088
+      rumput_51: 2845750178856981580
+      rumput_52: -1828706636572543353
+      rumput_53: -8799285967838172963
+      rumput_54: 8441734377352573977
+      rumput_55: -1907351675851027148
+      rumput_56: -2287392218909057501
+      rumput_57: -812722816283017866
+      rumput_58: 9095682732845346227
+      rumput_59: 6412777354964366867
+      rumput_6: -8661975097889226807
+      rumput_60: 6387211835893029842
+      rumput_61: 4037435113213028393
+      rumput_62: -5040180165313526273
+      rumput_63: -2390682031045711971
+      rumput_64: 1038187366655927713
+      rumput_65: 5764136567645329001
+      rumput_66: -1833668882736046309
+      rumput_67: 8239211393937785515
+      rumput_68: 1643657305667533174
+      rumput_69: 3933159255812042876
+      rumput_7: -2600716385304282675
+      rumput_70: -9219531490379757826
+      rumput_71: -4865390876393807305
+      rumput_72: 6730212362241949739
+      rumput_73: -6159715574212818061
+      rumput_74: 5552273430557996915
+      rumput_75: -1030974423352022349
+      rumput_76: -3870183725605606776
+      rumput_77: 5055706906418334732
+      rumput_78: -3586906666199051813
+      rumput_79: 2230043836349524650
+      rumput_8: 3909038136346030581
+      rumput_80: 8870337700775231238
+      rumput_81: -2945320593623974488
+      rumput_82: -6519899716112210543
+      rumput_83: -6826374708382821504
+      rumput_84: -8390341377570233986
+      rumput_85: -5258082462974225956
+      rumput_86: 4011695142075746972
+      rumput_87: 2737077920989688407
+      rumput_88: -8451313745321152373
+      rumput_89: -6255870228859535279
+      rumput_9: -4866899682078670939
+      rumput_90: 9055955815875790907
+      rumput_91: 1925998003566772564
+      rumput_92: 6043572085715570224
+      rumput_93: 8828116567017709847
+      rumput_94: -1511388996117721180
+      rumput_95: -8249460169742479423
+      rumput_96: 3252974564290732088
+      rumput_97: -6852932571460390364
+      rumput_98: 4291240380517909929
+      rumput_99: 5674681936029871999
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
