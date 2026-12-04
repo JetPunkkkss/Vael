@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: a4908cef0a846a94aaecaa5d04ce78b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2740100945978559020
+    second: White Vael Title-01_0
+  - first:
+      213: 3237320094964414604
+    second: White Vael Title-01_1
+  - first:
+      213: 6696275315755091429
+    second: White Vael Title-01_2
+  - first:
+      213: 5537769526065903211
+    second: White Vael Title-01_3
+  - first:
+      213: -4171120670948521702
+    second: White Vael Title-01_4
+  - first:
+      213: -4840507746143568632
+    second: White Vael Title-01_5
+  - first:
+      213: -7081210703564293398
+    second: White Vael Title-01_6
+  - first:
+      213: 536378692166440224
+    second: White Vael Title-01_7
+  - first:
+      213: 8317637563241057667
+    second: White Vael Title-01_8
+  - first:
+      213: 7128328825625956637
+    second: White Vael Title-01_9
+  - first:
+      213: -7157243819912416869
+    second: White Vael Title-01_10
+  - first:
+      213: -1067146511648568670
+    second: White Vael Title-01_11
+  - first:
+      213: -226651831899748283
+    second: White Vael Title-01_12
+  - first:
+      213: 9003260480018479166
+    second: White Vael Title-01_13
+  - first:
+      213: -4019121905333569157
+    second: White Vael Title-01_14
+  - first:
+      213: 8723951451418377572
+    second: White Vael Title-01_15
+  - first:
+      213: 8816157725383799114
+    second: White Vael Title-01_16
+  - first:
+      213: -1104911403633558586
+    second: White Vael Title-01_17
+  - first:
+      213: -3492813520089683815
+    second: White Vael Title-01_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: White Vael Title-01_0
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 3382
+        width: 9467
+        height: 5034
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a83cdea4bc60620800000000000000
+      internalID: 2740100945978559020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_1
+      rect:
+        serializedVersion: 2
+        x: 3470
+        y: 3397
+        width: 2126
+        height: 4351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88769c69754dec20800000000000000
+      internalID: 3237320094964414604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_2
+      rect:
+        serializedVersion: 2
+        x: 5867
+        y: 4765
+        width: 1673
+        height: 2986
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e58cc9dbe2fdec50800000000000000
+      internalID: 6696275315755091429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_3
+      rect:
+        serializedVersion: 2
+        x: 7803
+        y: 4765
+        width: 2266
+        height: 3651
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6634292b0c1adc40800000000000000
+      internalID: 5537769526065903211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_4
+      rect:
+        serializedVersion: 2
+        x: 9990
+        y: 6548
+        width: 521
+        height: 1225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1903dc69d33d16c0800000000000000
+      internalID: -4171120670948521702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_5
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 4104
+        width: 300
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80df59ad9df03dcb0800000000000000
+      internalID: -4840507746143568632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_6
+      rect:
+        serializedVersion: 2
+        x: 6286
+        y: 4104
+        width: 300
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea3b5a026c7abd90800000000000000
+      internalID: -7081210703564293398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_7
+      rect:
+        serializedVersion: 2
+        x: 7493
+        y: 4404
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0255ba32499917700800000000000000
+      internalID: 536378692166440224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_8
+      rect:
+        serializedVersion: 2
+        x: 8402
+        y: 4103
+        width: 247
+        height: 372
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dcd678b4f2e6370800000000000000
+      internalID: 8317637563241057667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_9
+      rect:
+        serializedVersion: 2
+        x: 8674
+        y: 4108
+        width: 315
+        height: 405
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11dc95ac49ece260800000000000000
+      internalID: 7128328825625956637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_10
+      rect:
+        serializedVersion: 2
+        x: 3354
+        y: 4103
+        width: 236
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91b24f9aac5cac90800000000000000
+      internalID: -7157243819912416869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_11
+      rect:
+        serializedVersion: 2
+        x: 5886
+        y: 4100
+        width: 245
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aac3e1d6ebb031f0800000000000000
+      internalID: -1067146511648568670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_12
+      rect:
+        serializedVersion: 2
+        x: 6602
+        y: 4100
+        width: 297
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5488ce71c55cadcf0800000000000000
+      internalID: -226651831899748283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_13
+      rect:
+        serializedVersion: 2
+        x: 6918
+        y: 4106
+        width: 211
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3870db84b102fc70800000000000000
+      internalID: 9003260480018479166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_14
+      rect:
+        serializedVersion: 2
+        x: 7140
+        y: 4108
+        width: 299
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79f99bdbe53938c0800000000000000
+      internalID: -4019121905333569157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_15
+      rect:
+        serializedVersion: 2
+        x: 7458
+        y: 4108
+        width: 146
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dbb83af93b11970800000000000000
+      internalID: 8723951451418377572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_16
+      rect:
+        serializedVersion: 2
+        x: 7619
+        y: 4108
+        width: 299
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a413151cdb8495a70800000000000000
+      internalID: 8816157725383799114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_17
+      rect:
+        serializedVersion: 2
+        x: 7934
+        y: 3969
+        width: 272
+        height: 390
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbb426bee09aa0f0800000000000000
+      internalID: -1104911403633558586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Vael Title-01_18
+      rect:
+        serializedVersion: 2
+        x: 8994
+        y: 3969
+        width: 278
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9986f54fb98078fc0800000000000000
+      internalID: -3492813520089683815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 78e4478c7e2ae0e488ff4fdc95b46680
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      White Vael Title-01_0: 2740100945978559020
+      White Vael Title-01_1: 3237320094964414604
+      White Vael Title-01_10: -7157243819912416869
+      White Vael Title-01_11: -1067146511648568670
+      White Vael Title-01_12: -226651831899748283
+      White Vael Title-01_13: 9003260480018479166
+      White Vael Title-01_14: -4019121905333569157
+      White Vael Title-01_15: 8723951451418377572
+      White Vael Title-01_16: 8816157725383799114
+      White Vael Title-01_17: -1104911403633558586
+      White Vael Title-01_18: -3492813520089683815
+      White Vael Title-01_2: 6696275315755091429
+      White Vael Title-01_3: 5537769526065903211
+      White Vael Title-01_4: -4171120670948521702
+      White Vael Title-01_5: -4840507746143568632
+      White Vael Title-01_6: -7081210703564293398
+      White Vael Title-01_7: 536378692166440224
+      White Vael Title-01_8: 8317637563241057667
+      White Vael Title-01_9: 7128328825625956637
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
