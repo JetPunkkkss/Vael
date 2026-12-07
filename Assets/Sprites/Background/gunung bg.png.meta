@@ -44,6 +44,7 @@ TextureImporter:
   - first:
       213: 9079618579202819902
     second: gunung bg_13
+<<<<<<< Updated upstream
   - first:
       213: -873913887997012783
     second: gunung bg_14
@@ -92,6 +93,8 @@ TextureImporter:
   - first:
       213: -4732615721084054527
     second: gunung bg_29
+=======
+>>>>>>> Stashed changes
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -190,10 +193,17 @@ TextureImporter:
       name: gunung bg_0
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 108
         y: 3503
         width: 1085
         height: 468
+=======
+        x: 42
+        y: 3175
+        width: 1440
+        height: 620
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -212,10 +222,17 @@ TextureImporter:
       name: gunung bg_2
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 3202
         y: 3597
         width: 706
         height: 433
+=======
+        x: 1629
+        y: 3303
+        width: 1092
+        height: 367
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -234,9 +251,15 @@ TextureImporter:
       name: gunung bg_3
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 1303
         y: 3600
         width: 823
+=======
+        x: 2831
+        y: 3424
+        width: 1126
+>>>>>>> Stashed changes
         height: 276
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -256,10 +279,17 @@ TextureImporter:
       name: gunung bg_4
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 2208
         y: 3691
         width: 849
         height: 208
+=======
+        x: 241
+        y: 2532
+        width: 1229
+        height: 565
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -278,10 +308,17 @@ TextureImporter:
       name: gunung bg_5
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 258
         y: 3008
         width: 926
         height: 437
+=======
+        x: 1717
+        y: 2681
+        width: 1028
+        height: 369
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -300,10 +337,17 @@ TextureImporter:
       name: gunung bg_6
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 1370
         y: 3131
         width: 774
         height: 279
+=======
+        x: 2950
+        y: 2653
+        width: 831
+        height: 285
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -322,10 +366,17 @@ TextureImporter:
       name: gunung bg_7
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 2298
         y: 3110
         width: 626
         height: 215
+=======
+        x: 17
+        y: 1828
+        width: 1219
+        height: 460
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -344,10 +395,17 @@ TextureImporter:
       name: gunung bg_8
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 3137
         y: 3071
         width: 819
         height: 462
+=======
+        x: 1318
+        y: 1828
+        width: 1533
+        height: 406
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -366,10 +424,17 @@ TextureImporter:
       name: gunung bg_9
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 96
         y: 2360
         width: 3828
         height: 496
+=======
+        x: 2894
+        y: 1848
+        width: 1144
+        height: 456
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -385,6 +450,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+<<<<<<< Updated upstream
       name: gunung bg_11
       rect:
         serializedVersion: 2
@@ -392,6 +458,37 @@ TextureImporter:
         y: 1828
         width: 1219
         height: 460
+=======
+      name: gunung bg_10
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 866
+        width: 1498
+        height: 752
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a19f859fa276440800000000000000
+      internalID: 4928955567608240718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gunung bg_11
+      rect:
+        serializedVersion: 2
+        x: 2453
+        y: 739
+        width: 546
+        height: 878
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -410,10 +507,17 @@ TextureImporter:
       name: gunung bg_12
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 1318
         y: 1828
         width: 1533
         height: 406
+=======
+        x: 3173
+        y: 84
+        width: 572
+        height: 907
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -432,10 +536,17 @@ TextureImporter:
       name: gunung bg_13
       rect:
         serializedVersion: 2
+<<<<<<< Updated upstream
         x: 2894
         y: 1848
         width: 1144
         height: 456
+=======
+        x: 452
+        y: 57
+        width: 1523
+        height: 780
+>>>>>>> Stashed changes
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -450,6 +561,7 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+<<<<<<< Updated upstream
     - serializedVersion: 2
       name: gunung bg_14
       rect:
@@ -802,11 +914,17 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+=======
+>>>>>>> Stashed changes
     outline: []
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< Updated upstream
     spriteID: da0dc5bd9785ffa4ab927af7922bcf18
+=======
+    spriteID: b57a9aa5a842e04488fe1ab56095e8db
+>>>>>>> Stashed changes
     internalID: 0
     vertices: []
     indices: 
@@ -822,6 +940,7 @@ TextureImporter:
       gunung bg_11: 3267087020356972265
       gunung bg_12: -2400501522677157319
       gunung bg_13: 9079618579202819902
+<<<<<<< Updated upstream
       gunung bg_14: -873913887997012783
       gunung bg_15: -450755843980812113
       gunung bg_16: -9043929708620093648
@@ -839,6 +958,9 @@ TextureImporter:
       gunung bg_27: 6750579936108243371
       gunung bg_28: -2030845420492779437
       gunung bg_29: -4732615721084054527
+=======
+      gunung bg_2: 2729390364976622446
+>>>>>>> Stashed changes
       gunung bg_3: -7988855852299539937
       gunung bg_4: 3549748206341929963
       gunung bg_5: -5683675973362344770

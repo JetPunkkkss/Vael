@@ -55,7 +55,7 @@ Material:
     m_Floats:
     - _EnableExternalAlpha: 0
     - _TouchBend: 0
-    - _WindSpeed: 2
+    - _WindSpeed: 4.86
     - _WindStrength: 0.2
     - _ZWrite: 0
     m_Colors:
